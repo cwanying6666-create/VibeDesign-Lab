@@ -55,7 +55,12 @@ function SiteHeader() {
   return <header className="pen-header">
     <a className="pen-brand" href="#about" aria-label={`${homepage.brand}，返回首页`}><img src={asset('brand')} alt="" /><span>{homepage.brand}</span></a>
     <nav aria-label="主导航">{navigation.map(item => <a key={item.target} href={`#${item.target}`} aria-current={activeSection === item.target ? 'location' : undefined}>{item.label}</a>)}</nav>
-    <a className="pen-contact-link" href="#contact">Contact<Arrow /></a>
+    <a className="pen-knowledge-link" href="https://langwei-design-picks.cwanying6666.chatgpt.site/">
+      去知识库
+      <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+        <path d="M5 15.2188L15 5.21875M15 15.2188V5.21875H5" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" />
+      </svg>
+    </a>
   </header>;
 }
 function HeroSection() {
