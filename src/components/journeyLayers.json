@@ -1,0 +1,238 @@
+[
+  {
+    "texts": [
+      "我从小就喜欢",
+      "画画",
+      "去哪里都要拿着画笔"
+    ],
+    "images": [
+      {
+        "src": "/assets/journey/俏皮彩绘女孩艺术家.webp",
+        "x": 553,
+        "y": 235,
+        "width": 334,
+        "height": 501,
+        "angle": 0
+      },
+      {
+        "src": "/assets/journey/小小画家彩色贴纸.webp",
+        "x": 914.0060497880295,
+        "y": 356,
+        "width": 323,
+        "height": 162,
+        "angle": 10.674106628342736
+      }
+    ],
+    "background": "/assets/journey/柔彩薰衣草星芒背景.webp",
+    "title": {
+      "x": 556,
+      "y": 110,
+      "width": 328,
+      "height": 64
+    },
+    "description": {
+      "x": 410,
+      "y": 186,
+      "width": 620,
+      "fontSize": 21,
+      "lineHeight": 1.8
+    }
+  },
+  {
+    "texts": [
+      "后来考上了",
+      "设计",
+      "专业",
+      "一路读到研究生，也慢慢找到了自己喜欢的方向。"
+    ],
+    "images": [
+      {
+        "src": "/assets/journey/灵感迸发的设计研究生.webp",
+        "x": 553,
+        "y": 235,
+        "width": 334,
+        "height": 501,
+        "angle": -7.016709298534876e-15
+      },
+      {
+        "src": "/assets/journey/江南大学云朵贴纸.webp",
+        "x": 218,
+        "y": 338.4382476373746,
+        "width": 219,
+        "height": 110,
+        "angle": -8.517984931033105
+      },
+      {
+        "src": "/assets/journey/湖南大学硕士彩色贴纸.webp",
+        "x": 909.0105672077007,
+        "y": 447,
+        "width": 262,
+        "height": 131,
+        "angle": 7.902354278106333
+      }
+    ],
+    "background": "/assets/journey/柔彩薰衣草星芒背景.webp",
+    "title": {
+      "x": 533,
+      "y": 79,
+      "width": 374,
+      "height": 76
+    },
+    "description": {
+      "x": 410,
+      "y": 162,
+      "width": 620,
+      "fontSize": 21,
+      "lineHeight": 1.8
+    }
+  },
+  {
+    "texts": [
+      "毕业后成为了一名",
+      "设计师",
+      "在大厂里积累经验，也对设计有了更多理解。"
+    ],
+    "images": [
+      {
+        "src": "/assets/journey/街头风眨眼女孩3D角色.webp",
+        "x": 553,
+        "y": 235,
+        "width": 334,
+        "height": 501,
+        "angle": 0
+      },
+      {
+        "src": "/assets/journey/字节设计师_单独标签_400.webp",
+        "x": 930.19056821708,
+        "y": 373,
+        "width": 255,
+        "height": 255,
+        "angle": 15.977338028926171
+      },
+      {
+        "src": "/assets/journey/京东设计师云朵贴纸徽章.webp",
+        "x": 156,
+        "y": 290.52763018958603,
+        "width": 227,
+        "height": 151,
+        "angle": -8.238473469055936
+      },
+      {
+        "src": "/assets/journey/华为设计师梦幻徽章.webp",
+        "x": 354,
+        "y": 442.68827694593097,
+        "width": 181,
+        "height": 121,
+        "angle": -0.8510087657015825
+      },
+      {
+        "src": "/assets/journey/云朵贴纸：体验设计师.webp",
+        "x": 869.1010886731419,
+        "y": 255.8265480786008,
+        "width": 213,
+        "height": 159,
+        "angle": -5.611187287575462
+      }
+    ],
+    "background": "/assets/journey/柔彩薰衣草星芒背景.webp",
+    "title": {
+      "x": 502,
+      "y": 79,
+      "width": 436,
+      "height": 76
+    },
+    "description": {
+      "x": 410,
+      "y": 162,
+      "width": 620,
+      "fontSize": 21,
+      "lineHeight": 1.8
+    }
+  },
+  {
+    "texts": [
+      "现在开始折腾",
+      "AI * 设计",
+      "我想看看，在 AI 能给设计师带来多少可能性。"
+    ],
+    "images": [
+      {
+        "src": "/assets/journey/活力设计师蓝色贴纸.webp",
+        "x": 930.3980103735848,
+        "y": 242,
+        "width": 189,
+        "height": 189,
+        "angle": 10.486279069119906
+      },
+      {
+        "src": "/assets/journey/俏皮眨眼的创意设计师女孩.webp",
+        "x": 535,
+        "y": 231,
+        "width": 348,
+        "height": 523,
+        "angle": 0
+      },
+      {
+        "src": "/assets/journey/浅蓝波浪贴纸：Vibe Coder.webp",
+        "x": 145,
+        "y": 333,
+        "width": 240,
+        "height": 160,
+        "angle": 0
+      },
+      {
+        "src": "/assets/journey/OPC_单独标签_400.webp",
+        "x": 932.2594800168481,
+        "y": 429,
+        "width": 188,
+        "height": 188,
+        "angle": 25.609246124604894
+      },
+      {
+        "src": "/assets/journey/AI设计师_单独标签_400.webp",
+        "x": 302,
+        "y": 493,
+        "width": 216,
+        "height": 216,
+        "angle": 0
+      },
+      {
+        "src": "/assets/journey/FDE_单独标签_400.webp",
+        "x": 351.9282950421075,
+        "y": 213.66757437180695,
+        "width": 139,
+        "height": 139,
+        "angle": -5.642890100574996
+      }
+    ],
+    "background": "/assets/journey/柔彩薰衣草星芒背景.webp",
+    "title": {
+      "x": 502,
+      "y": 79,
+      "width": 436,
+      "height": 76
+    },
+    "description": {
+      "x": 410,
+      "y": 162,
+      "width": 620,
+      "fontSize": 21,
+      "lineHeight": 1.8
+    }
+  },
+  {
+    "texts": [
+      "这是我正在探索的",
+      "——VibeDesign 之路"
+    ],
+    "images": [],
+    "background": "/assets/journey/柔彩薰衣草星芒背景.webp",
+    "title": {
+      "x": 504.5,
+      "y": 309.5,
+      "width": 431,
+      "height": 190
+    },
+    "description": null
+  }
+]

@@ -2,9 +2,8 @@
 .pen-section-stack .scroll-stack__inner { padding-inline: 0; }
 .pen-section-stack .scroll-stack-card { --stack-corner: min(40px, var(--scroll-stack-top-gap, 40px)); height: auto; min-height: calc(100svh - var(--section-stack-top)); padding: 0; border-radius: var(--stack-corner) var(--stack-corner) 0 0; color: var(--pen-ink); background: var(--pen-white); box-shadow: none; }
 .pen-section-stack .pen-stack-introduction { border-radius: 0; }
-.pen-section-stack .pen-stack-articles,
-.pen-section-stack .pen-stack-course { box-shadow: 0 -14px 40px -24px rgb(63 39 103 / 22%); }
-.pen-section-stack .pen-stack-course { background: var(--pen-course-bg); }
+.pen-section-stack .pen-stack-articles { box-shadow: 0 -14px 40px -24px rgb(63 39 103 / 22%); }
+.pen-course-flow { position: relative; background: transparent; }
 .pen-section-stack .pen-course { border-radius: inherit; box-shadow: none; }
 /* Keep the folder's draggable and enlarged pages free of clipping. Only the
    opaque card background needs a rounded edge. */
@@ -19,3 +18,9 @@
   .pen-section-stack .scroll-stack-card { transform: none !important; filter: none !important; will-change: auto; }
   .pen-section-stack .scroll-stack-card__shade { display: none; }
 }
+
+/* Space belongs to the flow; the visible tear is painted on the shelf itself
+   so the stacked WebGL section cannot cover it. */
+.shelf-course-paper { height: clamp(90px, 8vw, 130px); background: var(--pen-course-bg); pointer-events: none; }
+.pen-course-flow { background: var(--pen-course-bg); }
+@media (max-width: 767px) { .shelf-course-paper { height: 75px; } }

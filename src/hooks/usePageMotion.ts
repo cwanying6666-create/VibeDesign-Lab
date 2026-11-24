@@ -9,6 +9,8 @@ gsap.registerPlugin(useGSAP, ScrollTrigger, ScrollToPlugin);
 // Sticky cards have already moved when navigating back. Use their natural flow
 // position, rather than the currently pinned screen position, for anchor targets.
 function anchorTop(target: HTMLElement) {
+  const pinSpacer = target.parentElement;
+  if (pinSpacer?.classList.contains('pin-spacer')) return pinSpacer.getBoundingClientRect().top + window.scrollY;
   const slot = target.closest<HTMLElement>('[data-stack-slot]');
   if (!slot?.parentElement) return target.getBoundingClientRect().top + window.scrollY;
   let top = slot.parentElement.getBoundingClientRect().top + window.scrollY;
@@ -28,6 +30,25 @@ export function usePageMotion() {
     let disposed = false;
     let scrollTween: gsap.core.Tween | undefined;
     const media = gsap.matchMedia();
+    media.add('(min-width: 1024px) and (prefers-reduced-motion: no-preference)', () => {
+      const hero = host.querySelector<HTMLElement>('.pen-hero');
+      if (!hero) return;
+      // One timeline owns the entire hero introduction, in the annotated order.
+      gsap.timeline({
+        defaults: { duration: 0.24, ease: 'power2.out', clearProps: 'opacity,transform' },
+        scrollTrigger: { trigger: hero, start: 'top 85%', once: true },
+      })
+        .addLabel('introduction', 0)
+        .from(hero.querySelector('.pen-positioning'), { opacity: 0, y: 12 }, 'introduction')
+        .addLabel('title', 0.12)
+        .from(hero.querySelector('.pen-hero-title'), { opacity: 0, y: 16, duration: 0.28 }, 'title')
+        .addLabel('ai', 0.24)
+        .from(hero.querySelector('.pen-ai-sticker'), { opacity: 0, scale: 0.85 }, 'ai')
+        .addLabel('vibe', 0.34)
+        .from(hero.querySelector('.pen-vibe-sticker'), { opacity: 0, scale: 0.85 }, 'vibe')
+        .addLabel('social', 0.44)
+        .from(hero.querySelectorAll('.hero-social-item'), { opacity: 0, scale: 0, duration: 0.3, stagger: 0.04, ease: 'power3.out' }, 'social');
+    }, host);
     media.add('(prefers-reduced-motion: no-preference)', () => {
       host.querySelectorAll<HTMLElement>('[data-reveal-group]').forEach(group => {
         const items = group.querySelectorAll<HTMLElement>('[data-reveal-item]');
@@ -62,7 +83,7 @@ export function usePageMotion() {
       const destination = () => {
         if (id === 'about') return 0;
         const headerHeight = host.querySelector('.pen-header-shell')?.getBoundingClientRect().height || 0;
-        return Math.max(0, Math.min(anchorTop(target) - headerHeight - 12, document.documentElement.scrollHeight - innerHeight));
+        return Math.max(0, Math.min(anchorTop(target) - (id === 'articles' ? 0 : headerHeight + 12), document.documentElement.scrollHeight - innerHeight));
       };
       if (location.hash !== hash) {
         const oldURL = location.href;

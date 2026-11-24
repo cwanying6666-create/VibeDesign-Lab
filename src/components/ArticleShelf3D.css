@@ -1,0 +1,68 @@
+.article-shelf { position: relative; width: 100%; background: #fff1da; overflow: hidden; isolation: isolate; }
+.shelf-viewport { position: relative; width: 100%; height: calc(100svh - 115px); min-height: 580px; max-height: 1000px; touch-action: pan-y; cursor: grab; }
+.shelf-title-sticker { position: absolute; z-index: 1; width: max-content; max-width: min(320px, calc(100% - 32px)); padding: 6px 9px; transform: translate(-50%, -100%) rotate(3deg); pointer-events: none; color: #242126; font-family: var(--pen-font-latin), "PingFang SC", "Microsoft YaHei", sans-serif; font-size: clamp(16px, 1.35vw, 23px); font-weight: 900; line-height: 1.2; text-align: center; overflow-wrap: anywhere; filter: url("#shelf-rounded-sticker") drop-shadow(0 2px 3px #24212626); }
+.shelf-title-sticker[hidden] { display: none; }
+.shelf-viewport canvas { display: block; touch-action: pan-y; width: 100%; height: 100%; }
+.shelf-fallback { position: absolute; inset: 0 0 45px; display: grid; place-items: center; background: #fff1da; }
+.shelf-fallback img { width: 100%; height: 100%; object-fit: cover; }
+.shelf-fallback span { position: absolute; bottom: 20px; padding: 10px 18px; border-radius: 24px; background: #fff9; color: #684394; font-size: 14px; }
+.shelf-toolbar { height: 45px; display: flex; gap: 12px; align-items: center; justify-content: space-between; padding: 0 22px; color: #7852a1; background: #fff7e9; font-size: 12px; letter-spacing: .06em; }
+.shelf-toolbar button { border: 0; background: transparent; color: #684394; cursor: pointer; font: inherit; }
+.shelf-toolbar button:focus-visible { outline: 2px solid #9262dc; outline-offset: 4px; }
+.shelf-toolbar-actions { display: flex; align-items: center; gap: 24px; }
+.shelf-categories { display: none; }
+.shelf-keyboard { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.shelf-keyboard:focus-within { clip-path: none; width: auto; height: auto; inset: auto 12px 48px; padding: 12px; background: #fff9f2; box-shadow: 0 4px 25px #68439433; border-radius: 12px; z-index: 3; }
+.shelf-keyboard button { position: absolute; opacity: 0; pointer-events: none; }
+.shelf-keyboard button:focus { position: static; opacity: 1; pointer-events: auto; border: 2px solid #9565cf; border-radius: 8px; background: white; color: #60418c; padding: 10px; }
+.pen-articles:has(.article-shelf) .pen-articles-stage { width: 100%; max-width: none; padding: 0; height: auto; min-height: 0; }
+.article-view-content[data-view=shelf] { position: relative; margin: 0; }
+.shelf-return { position: absolute; right: 40px; top: 40px; border: 1px solid #ad86d7; border-radius: 24px; background: #faf6ff; padding: 10px 20px; color: #684394; cursor: pointer; z-index: 4; }
+.article-view-content[data-view=list] .article-archive { top: 88px; }
+.pen-articles-stage:has(.article-view-content[data-view=list]) { min-height: 720px; }
+@media(max-width:767px) {
+  .shelf-return { position: relative; top: auto; right: auto; display: block; margin: 20px 0 24px auto; }
+  .article-view-content[data-view=list] .article-archive { position: relative; top: auto; left: auto; right: auto; }
+}
+@media(max-width:639px) {
+  .shelf-categories { display: flex; gap: 6px; padding: 14px 10px; background: #fff4e1; justify-content: center; }
+  .shelf-categories button { border: 1px solid #dbc3ed; border-radius: 20px; background: #fff9f5; color: #79509e; padding: 8px 10px; font-size: 12px; }
+  .shelf-categories button[aria-pressed=true] { background: #ead9fa; border-color: #9868c8; color: #623794; }
+  .shelf-viewport { height: calc(100svh - 180px); min-height: 510px; max-height: 800px; }
+  .shelf-fallback { top: 60px; bottom: 52px; }
+  .shelf-toolbar { padding: 0 10px; font-size: 10px; height: 52px; }
+  .shelf-toolbar span { max-width: 42%; }
+  .shelf-toolbar-actions { gap: 10px; }
+}
+
+.shelf-camera-controls{position:absolute;right:20px;top:16px;z-index:2;display:flex;gap:4px;padding:4px;background:#fff8eddd;border:1px solid #d8b6ec;border-radius:24px;backdrop-filter:blur(8px)}
+.shelf-camera-controls button{font:inherit;font-size:12px;color:#79509e;border:0;background:transparent;border-radius:18px;padding:7px 14px;cursor:pointer}
+.shelf-camera-controls button[aria-pressed=true]{background:#ead9fa;color:#623794}.shelf-camera-controls button:focus-visible{outline:2px solid #9868c8}
+@media(max-width:639px){.shelf-camera-controls{top:70px;right:10px}.shelf-camera-controls button{padding:5px 10px;font-size:11px}}
+
+/* Immersive article room: one full viewport, with no surrounding toolbar. */
+.pen-articles:has(.article-view-content[data-view=shelf]) { scroll-margin-top: calc(-1 * (var(--pen-header-height) + 12px)); }
+.pen-articles-stage:has(.article-view-content[data-view=shelf]) { min-height: 100svh; }
+/* Extend the floor below the original camera framing for the paper edge. */
+.article-shelf {
+  --shelf-paper-depth: clamp(140px, 13vw, 200px);
+  padding-bottom: 0;
+}
+.article-shelf .shelf-viewport { height: calc(100svh + var(--shelf-paper-depth)); min-height: 0; max-height: none; }
+.article-shelf .shelf-fallback { inset: 0; }
+.pen-section-stack .pen-stack-articles:has(.article-shelf) { border-radius: 0; box-shadow: none; }
+body[data-shelf-immersive] .pen-header-shell { pointer-events: none; }
+
+.shelf-viewport .shelf-title-sticker { z-index: 2; }
+
+/* The paper is confined to the extra strip below the original canvas. */
+.article-shelf::after {
+  content: "";
+  position: absolute;
+  z-index: 5;
+  left: 0; right: 0; bottom: -1px;
+  height: var(--shelf-paper-depth);
+  background: url('/assets/contact-stickers/shelf-torn-paper.svg') center top / 100% calc(100% + 4px) no-repeat;
+  box-shadow: inset 0 -3px 0 var(--pen-course-bg);
+  pointer-events: none;
+}

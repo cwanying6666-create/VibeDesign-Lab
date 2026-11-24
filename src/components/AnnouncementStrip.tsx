@@ -47,7 +47,7 @@ export function AnnouncementStrip() {
   return <a ref={stripRef} className="pen-announcement" href="#courses" aria-label="课程上新公告，跳转到我在做">
     <div ref={trackRef} className="pen-announcement-track">
       {Array.from({ length: copies }, (_, repeat) => <span className="pen-announcement-repeat" key={repeat} aria-hidden={repeat > 0 ? true : undefined}>
-        {homepage.announcement.map(text => <span className="pen-announcement-item" key={text}>{text}<img src="/assets/pen/xbSwH.png" alt="" aria-hidden="true" /></span>)}
+        {homepage.announcement.map(text => <span className="pen-announcement-item" key={text}>{text}<img src="/assets/pen/xbSwH.webp" alt="" aria-hidden="true" /></span>)}
       </span>)}
     </div>
   </a>;

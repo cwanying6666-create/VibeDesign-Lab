@@ -1,0 +1,9 @@
+.wechat-feedback-host { position: fixed; inset: 0; z-index: 10000; display: grid; place-items: center; pointer-events: none; }
+.wechat-feedback { position: relative; width: 497px; height: 155px; animation: wechat-notice-in .2s ease-out both; }
+.wechat-feedback-pill { position: absolute; inset: 29px 0 0; background: #fff; border-radius: 100px; box-shadow: 0 3px 6px #0000004d; }
+.wechat-feedback-avatar { position: absolute; top: 0; left: 21px; width: 136px; height: 136px; object-fit: contain; }
+.wechat-feedback-copy { position: absolute; top: 57px; left: 158px; }
+.wechat-feedback-account { margin: 0; color: #000; font-family: Inter, sans-serif; font-size: 30px; font-weight: 400; line-height: 36px; }
+.wechat-feedback-description { margin: 9px 0 0; color: #0009; font-family: 'Noto Sans SC', sans-serif; font-size: 20px; font-weight: 400; line-height: 25px; white-space: nowrap; }
+@keyframes wechat-notice-in { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+@media (prefers-reduced-motion: reduce) { .wechat-feedback { animation: none; } }

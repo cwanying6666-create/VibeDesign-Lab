@@ -1,411 +1,240 @@
-# Slush — Style Reference
-> inflatable sticker universe on pastel paper
-
-**Theme:** light
-
-Source measurements are normalized; roles and recommendations are interpreted. Font summary lists are independent, not paired by position. HTML examples are reconstructions, not source components.
-
-Slush runs on a sticker-book logic: pastel paper canvas, huge inflated 3D ribbons in electric blue, and a full rainbow of vivid sticker accents scattered like confetti. Display type is enormous and crushed (Lateral 800 at 200–640px, line-height 0.75–0.80) so the words become sculptural objects, not sentences. The six saturated brand colors function as a shared sticker palette — every color appears as a filled sticker, a card surface, or a decorative wash, never as a restrained accent. Components are rounded to the point of softness (20–40px on cards, pill-shaped on nav) and outlined in black for a hand-cut feel. The result reads less like a fintech landing page and more like a physical collage pinned to a pale wall.
-
-## Tokens — Colors
-
-| Name | Value | Token | Role |
-|------|-------|-------|------|
-| Carbon | `#000000` | `--color-carbon` | Primary text, card borders, filled CTA background, logo mark — creates the hand-cut sticker outline effect against pastel surfaces |
-| Paper White | `#ffffff` | `--color-paper-white` | Page canvas, card surfaces, outlined button fills, text on dark fills |
-| Sky Wash | `#dceeff` | `--color-sky-wash` | Hero section background, light blue pastel ground |
-| Concrete Gray | `#cccccc` | `--color-concrete-gray` | Secondary section background, neutral interlude surface |
-| Soft Mist | `#e9e9e9` | `--color-soft-mist` | Subtle button and surface tints, disabled states |
-| Electric Blue | `#4da2ff` | `--color-electric-blue` | Dominant brand color — 3D ribbon sculptures, body backgrounds, card washes, the visual signature that anchors every screen |
-| Mint Pop | `#55db9c` | `--color-mint-pop` | Green wash for highlight backgrounds, decorative bands, and soft emphasis behind content |
-| Lavender | `#e9ccff` | `--color-lavender` | Soft accent wash for cards, tags, sticker fills — the gentlest color in the palette |
-| Ember | `#fb4903` | `--color-ember` | Hot accent for sticker icons, badge fills, rocket body — warmest hit in the rainbow |
-| Sunburst | `#ffd731` | `--color-sunburst` | Sticker coin fills, highlight accents, yellow sticker decorations — never used for text backgrounds |
-| Voltage Violet | `#5c4ade` | `--color-voltage-violet` | Deep accent for wallet stickers, QR download cards, secondary CTAs — the anchor purple in the sticker set |
-
-## Tokens — Typography
-
-### Lateral — Display headlines only — the wordmark 'SLUSH' and section banners like 'ALL THINGS SUI' sit at 200–640px with crushed 0.75–0.80 line-height so the letters stack into sculptural blocks. This is anti-convention display: no other site pairs an 800-weight display face with line-height under 0.85, and the effect makes text behave like a physical object that wraps behind 3D ribbons. · `--font-lateral`
-- **Substitute:** Druk, Bowlby One, Antonio
-- **Weights:** 800
-- **Sizes:** 70px, 110px, 160px, 200px, 281px, 640px
-- **Line height:** 0.75–0.80
-- **Letter spacing:** normal
-- **Role:** Display headlines only — the wordmark 'SLUSH' and section banners like 'ALL THINGS SUI' sit at 200–640px with crushed 0.75–0.80 line-height so the letters stack into sculptural blocks. This is anti-convention display: no other site pairs an 800-weight display face with line-height under 0.85, and the effect makes text behave like a physical object that wraps behind 3D ribbons.
-
-### Aeonik Pro — All UI, body, nav, buttons, subheads. Weight 500 for body and metadata (12–16px), weight 700 for subheads and nav labels (24–30px), and a 64px 700-weight step for large supporting headlines. Tight letter-spacing (-0.010em) tightens the 14–16px body; slight opening (0.030–0.032em) on nav/button labels gives pill controls breathing room. · `--font-aeonik-pro`
-- **Substitute:** Inter, Satoshi, General Sans
-- **Weights:** 500, 700
-- **Sizes:** 12px, 13px, 14px, 15px, 16px, 24px, 30px, 64px
-- **Line height:** 1.00–1.56
-- **Letter spacing:** -0.010em body, 0.030em nav/buttons, 0.032em uppercase labels
-- **OpenType features:** `"ss01" on, "tnum"`
-- **Role:** All UI, body, nav, buttons, subheads. Weight 500 for body and metadata (12–16px), weight 700 for subheads and nav labels (24–30px), and a 64px 700-weight step for large supporting headlines. Tight letter-spacing (-0.010em) tightens the 14–16px body; slight opening (0.030–0.032em) on nav/button labels gives pill controls breathing room.
+# 浪味设计所 · DESIGN.md
 
-### Type Scale
+> 提取日期：2026-11-13。来源：当前本地网站源码，站点标识 https://www.vibedesignlab.xyz/ 。这是一份实现现状的设计规范，不是重新设计提案；本次未对线上版本做浏览器视觉比对。下文的视觉风格描述是对现有组件的归纳，尺寸、色值与断点来自源码。
 
-| Role | Family | Weight | Size | Line Height | Letter Spacing | Token |
-|------|--------|--------|------|-------------|----------------|-------|
-| caption | — | — | 12px | 1.56 | -0.01px | `--text-caption` |
-| body-lg | — | — | 15px | 1.39 | -0.01px | `--text-body-lg` |
-| subheading | — | — | 24px | 1.2 | -0.01px | `--text-subheading` |
-| heading-sm | — | — | 30px | 1.1 | -0.01px | `--text-heading-sm` |
-| heading | — | — | 64px | 1 | -0.01px | `--text-heading` |
-| display | — | — | 200px | 0.8 | 0px | `--text-display` |
-| display-lg | — | — | 640px | 0.75 | 0px | `--text-display-lg` |
+## 1. 品牌与视觉语言
 
-## Tokens — Spacing & Shapes
+品牌名称：浪味设计所；人物身份：浪味仙女、体验设计师。核心主题是设计师在 AI 时代的成长、公开学习与设计工作流。
 
-**Base unit:** 4px
+整体采用白底、深色文字、电光蓝强调与低饱和粉紫色辅助。视觉重心是带白色描边的 3D 人物、可交互贴纸、商品化的知识展架，以及奶油色复古打字机。版面以大块留白、短标题、旋转色块和胶囊按钮形成轻松的个人工作室气质。
 
-**Density:** comfortable
+延续此风格时：用蓝色承担主要行动与标题强调，用紫色承担辅助链接、细线和状态；用粉紫浅底组织氛围。优先复用现有插画，不用无关图标替换人物、商品或贴纸。普通内容保持清晰排版，装饰与动画不得遮挡阅读和点击。
 
-### Spacing Scale
+## 2. 配色
 
-| Name | Value | Token |
-|------|-------|-------|
-| 4 | 4px | `--spacing-4` |
-| 8 | 8px | `--spacing-8` |
-| 12 | 12px | `--spacing-12` |
-| 16 | 16px | `--spacing-16` |
-| 20 | 20px | `--spacing-20` |
-| 24 | 24px | `--spacing-24` |
-| 28 | 28px | `--spacing-28` |
-| 32 | 32px | `--spacing-32` |
-| 40 | 40px | `--spacing-40` |
-| 44 | 44px | `--spacing-44` |
-| 48 | 48px | `--spacing-48` |
-| 60 | 60px | `--spacing-60` |
-| 80 | 80px | `--spacing-80` |
-| 128 | 128px | `--spacing-128` |
-| 180 | 180px | `--spacing-180` |
-| 224 | 224px | `--spacing-224` |
+| 用途 | 色值 | 源码变量 |
+| --- | --- | --- |
+| 主文字 | `#151515` | `--pen-ink` |
+| 标题文字 | `#242126` | `--pen-heading-ink` |
+| 正文 | `#625d6d` | `--pen-body` |
+| 次要文字 | `#504b59` | `--pen-muted` |
+| 页面基础 | `#ffffff` | `--pen-white` |
+| 主要强调、主按钮 | `#173ef5` | `--pen-blue` |
+| 紫色链接与状态 | `#6240b1` | `--pen-purple` |
+| 紫色描边 | `#8b64dc` | `--pen-purple-border` |
+| 粉色标题底块 | `#f9c3e5` | `--pen-pink` |
+| 公告条与展架标牌 | `#d3c5fa` | `--pen-pool` |
+| 课程区域底色 | `#f8f6fe` | `--pen-course-bg` |
+| 胶囊浅底 | `#f5efff` | `--pen-sticker-bg` |
+| 标签浅底 | `#efedff` | `--pen-tag-bg` |
+| WORKFLOW 水印 | `#e6dffd` | `--pen-workflow` |
+| 轻分隔线 | `#e8e3f1` | `--pen-rule` |
 
-### Border Radius
+组件专用色：展架背景 `#fff2d9`，柜体粉色 `#f9c3e5`，边缘 `#ffd9ed`，内侧 `#ec8abb`；墙面奶油色 `#fff1d6`、紫色瓷砖 `#c79af1`；课程纸张 `#fffcf4`、纸张文字 `#383144`、纸张边线 `#e5dfd3`。这些组件色并不全部被抽象成全局变量。
 
-| Element | Value |
-|---------|-------|
-| nav | 1600px |
-| body | 30px |
-| cards | 20px |
-| pills | 1600px |
-| buttons | 1600px |
-| wallet-icon | 16px |
-| cards-elevated | 40px |
+## 3. 字体与排版
 
-### Layout
+| 使用位置 | 字体 |
+| --- | --- |
+| 中文全局 | Source Han Sans CN Core → Source Han Sans CN → PingFang SC → Microsoft YaHei → sans-serif |
+| 英文、数字 | Inter → 上述中文回退 |
+| 顶部品牌文字 | Smiley Sans，400 字重 |
+| 经历区与分类目录 | Noto Sans SC → 全局字体 |
 
-- **Page max-width:** 1440px
-- **Section gap:** 48px
-- **Card padding:** 24px
-- **Element gap:** 4-12px
+字体在 `public/fonts/` 自托管，使用 `font-display: swap`。中文与品牌字体有子集；完整思源字体负责缺字回退。不要删除完整字体和字体许可证。新增文案后，可用 `scripts/subset-fonts.py` 重新生成子集。
 
-## Components
+全局正文基准：21px / 1.45 / 400。长段落常用 1.8 行高。字重等级：400、500、600、700、800、900。小标题眉题 13px / 1.2 / 600，字距 2px。
 
-### Pill Nav Button
-**Role:** Top navigation links
+实际组件字号优先于根变量，不能直接把根变量当作最终显示字号：
 
-1600px border-radius, 1px solid #000000 border, #ffffff fill, Aeonik Pro 700 at 12–14px with 0.032em letter-spacing, 15px vertical padding, 12px horizontal padding. Sits inline in the nav bar with 4px gaps.
+| 元素 | 桌面常态 | 手机（≤767px） |
+| --- | --- | --- |
+| 品牌文字 | 25px | 20px |
+| 导航 | 16px | 14px |
+| 首屏介绍 | 22px | `clamp(12px, 3.7vw, 18px)` |
+| 首屏“我是” | 55px | `clamp(29px, 9vw, 46px)` |
+| 首屏姓名 | 67px | `clamp(34px, 10.7vw, 54px)` |
+| 课程主标题 | `clamp(28px, 4.1cqw, 60px)` | `clamp(28px, 8vw, 38px)` |
+| 课程强调词 | `clamp(27px, 3.85cqw, 56px)` | 继承主标题 |
+| 公告文字 | 22px | 17px |
+| 文章弹窗标题 | 30px | 24px |
+| 手机课程纸张正文 | — | 16px / 1.75 |
 
-### Filled CTA Button
-**Role:** Primary action — 'Launch App'
+桌面高度≤700px时，首屏两个标题块缩至 42px、52px，介绍为18px。课程中的 `cqw` 相对于课程舞台容器宽度，不是视口宽度。
 
-40px border-radius, #000000 background, #ffffff text, Aeonik Pro 700 at 13–14px, 10px vertical and 12px horizontal padding, 1px solid #000000 border (invisible against fill). Used for the single highest-priority action per screen.
+## 4. 页面结构与栅格
 
-### Outlined Ghost Button
-**Role:** Secondary action — 'Launch Web App', 'Download for Chrome'
+顺序：固定导航 → 人物首屏 → 滚动公告 → 五层个人经历 → 三维文章展架 → 课程打字机 → 撕纸过渡 → 联系贴纸。
 
-1600px border-radius, 1px solid #000000 border, #ffffff background, #000000 text, Aeonik Pro 700 at 13–14px with 0.032em letter-spacing, 10px vertical and 12px horizontal padding. Pairs beside or below the filled CTA.
+- 内容容器最大宽度1440px，水平居中。
+- 标准内容边距88px；≤1199px时48px；≤767px时 `clamp(20px, 5.6vw, 32px)`。
+- 常用基础间距8、16、24px；区域内另有明确的28、32、40、44px等组件间距，不强行归并成单一倍数系统。
+- 桌面导航高度68px；≤1023px改为116px双行导航。
+- 默认锚点避让固定导航：导航高度+12px；沉浸展架另有自己的滚动定位逻辑。
+- 桌面首屏占一个视口，优先 `100dvh`，公告条56px；人物底部允许向下延伸32px。
+- 手机首屏舞台680px，公告条52px；768–1023px舞台790px。
+- 桌面经历区采用sticky与纵深层叠；手机区块整体按自然顺序排列，经历区内部仍有纵深滚动。
 
-### Logo Mark
-**Role:** Brand identifier in nav
+## 5. 核心组件
 
-Circular black-outlined 'S' badge, 1600px radius, 1px #000000 border on #ffffff fill. Sits top-left at fixed position across all sections.
+### 导航
 
-### Plus Menu Button
-**Role:** Overflow/navigation trigger
+固定顶部、z-index 50。默认白色50%透明背景，20px模糊、140%饱和度，底部1px浅线；不支持模糊时使用96%不透明白底。品牌头像与文字在左，导航居中，Contact胶囊在右。导航激活项使用紫色、700字重；hover显示短下划线。
 
-Circular icon button, 1600px radius, 1px #000000 border, #ffffff fill, contains a + glyph in Aeonik Pro 700.
+进入经历区时切换白字透明导航，背后延伸210px紫色渐变。进入沉浸式文章展架时导航可淡出并禁止交互，退出后恢复。
 
-### QR Download Card
-**Role:** App download prompt
+### 按钮与标题贴纸
 
-20px border-radius card, #5c4ade background, split into QR code panel (white) and label panel (#5c4ade with white Aeonik Pro 700 'DOWNLOAD' text). Black hairline border on the QR panel.
+主按钮：蓝底白字、1px蓝色边框、100px胶囊圆角，基准最小高度52px，内边距10px 25px，图标间距24px，箭头29px。课程按钮另按容器缩放，最小高度44px。
 
-### Sticker Decoration
-**Role:** Playful visual accent floating around display text
+Contact：浅紫底、紫字、1.5px紫色描边、胶囊圆角；桌面常规宽145px、高39px（≤1199px宽130px），≤1023px为104×44px。hover改为紫底白字，active下移1px。
 
-Flat illustrated stickers (rocket, coin, wallet, checkmark) with 1px #000000 outline, 16–20px radius, filled with one of the six brand colors. Positioned as overlapping, rotated decorative elements around display type — never grid-aligned.
+强调标题为真实文本加色块：粉底黑字前缀旋转−3°，蓝底白字姓名旋转2°；通用蓝底强调词旋转−1°。AI标签带选框四角，旋转−8°；Vibe Designer为紫色描边胶囊，旋转6°。不要将正文也处理成倾斜贴纸。
 
-### Marquee Banner
-**Role:** Scrolling announcement strip
+### 三维知识展架
 
-Full-bleed horizontal band at page top, #000000 background, #ffffff Aeonik Pro 700 uppercase text at 12–13px with 0.032em letter-spacing, repeating message. Separates from the page edge with no padding.
+Three.js渲染奶油粉紫色三联展柜，文章按AI入门知识、AI工具指南、AI设计实战组织，商品模型作为文章入口。布局和文章绑定共享 `src/lib/shelfArticles.ts` 数据入口。
 
-### Display Headline Block
-**Role:** Hero/section sculptural text
+墙面与棋盘地面、粉色圆角柜体、淡紫标牌共同构成场景。视口使用一个屏幕高度加底部纸边延展；`--shelf-paper-depth: clamp(140px, 13vw, 200px)`。底部撕纸SVG只占额外条带。
 
-Lateral 800 at 200–640px, line-height 0.75–0.80, #000000 fill. Treated as a physical object that the 3D blue ribbon wraps behind. Always paired with a smaller Aeonik Pro tagline below.
+支持相机转动、商品选择、分类目录与列表降级。手机显示分类胶囊，按钮触控高度至少44px。不要删除键盘入口、加载占位图或失败时的文章列表入口。手机关闭动态阴影以降低渲染开销。
 
-### Tagline Subhead
-**Role:** Supporting line under display text
+### 文章与分类弹窗
 
-Aeonik Pro 500 at 24–64px, #000000, sits centered or left-aligned directly below the Lateral display block. The size step (24–64px) keeps it readable without competing with the display.
+使用原生dialog与全屏透明容器，遮罩为22%奶油白加16px模糊。内容模拟浏览器窗口：白色面板、20px圆角、56px工具栏、红黄绿窗口点、圆角地址栏。
 
-### 3D Ribbon Element
-**Role:** Signature visual motif — inflatable curved tube
+文章详情桌面使用商品展示与正文双栏；分类目录左侧为分类胶囊，右侧为文章列表。选中分类白底紫字并显示人物头像；文章条目hover/focus用紫色处理。
 
-Rendered 3D blue (#4da2ff) tubular form with a rough/grainy surface texture, full-bleed, wrapping behind display text. Functions as a brand symbol more than decoration — appears in every section.
+≤767px改为纵向排列，左右合计留32px，内容间距24px，尊重safe-area，标题可自动断词。分类标签横排，列表可内部滚动；关闭按钮扩大命中范围，读原文按钮至少44px高。
 
-### Section Background Panel
-**Role:** Full-bleed section ground
+### 课程打字机
 
-Alternates between #dceeff (light blue), #ffffff (white), and #cccccc (gray) across scroll. No border or shadow — sections are defined purely by color bands.
+浅紫背景、顶部42px圆角和轻微向上阴影。桌面舞台16:9，最大1440px，并随可用视口高度缩放。左侧文案约40%宽，右侧奶油紫色打字机约46%宽；淡紫色WORKFLOW作背景水印。
 
-## Do's and Don'ts
+纸张奶油白、1px暖灰边、2px顶部圆角，配轻微内阴影。课程内容为“01 / 这门课讲什么？”、“02 / 这门课怎么学？”以及三项统计。
 
-### Do
-- Use Lateral 800 at 200–640px with line-height 0.75–0.80 for any display headline; the crushed leading is non-negotiable for the sculptural text effect.
-- Apply the six-color sticker palette (Electric Blue, Mint Pop, Lavender, Ember, Sunburst, Voltage Violet) as a shared set — use multiple colors per screen, never pick one as 'the' accent.
-- Set all interactive elements (nav, buttons, cards) to 1px solid #000000 borders; the hand-cut outline is part of the visual language, not a fallback.
-- Round nav, buttons, and tags to 1600px (pill shape) and cards to 20–40px; softness is the system default.
-- Pair every display headline with a 3D blue ribbon or sticker cluster — display type never appears alone on a flat background.
-- Use Aeonik Pro 700 with 0.030–0.032em letter-spacing for all nav, button, and uppercase label text to give pill controls breathing room.
-- Alternate section backgrounds across #dceeff, #ffffff, and #cccccc to create visible scroll rhythm without dividers or shadows.
+手机取消16:9限制：标题、说明、按钮、可读课程纸张、机器图片依次流式排列；隐藏背景水印、纸张裁切窗口、敲键与撞针装饰。可读纸张采用24px 20px内边距、12px圆角。统计项允许换行。
 
-### Don't
-- Do not use any border-radius under 16px for cards or under 1600px for buttons/tags; sharp corners break the soft sticker-book feel.
-- Do not set line-height above 0.85 on Lateral display text — the crushed leading is what makes the type sculptural rather than typographic.
-- Do not use blue (#4da2ff) as a CTA fill or link color; it is a decorative/brand surface color, not an action color. CTAs are black-fill or outlined-black only.
-- Do not add box-shadows to cards, buttons, or surfaces; elevation is communicated through color bands and black outlines, never shadows.
-- Do not use green (#55db9c) as a success state color — it is a sticker accent, not a semantic state. Reserve it for decorative/checkmark stickers.
-- Do not constrain the page to a max-width under 1280px; the inflated display type and 3D ribbons need horizontal room to breathe.
-- Do not use gradients anywhere; the 3D ribbons carry all dimensional weight, and flat color fills preserve the sticker/paper aesthetic.
+### 联系贴纸
 
-## Surfaces
+白底，粉紫模糊光晕，淡粉CONTACT ME背景标题。人物、微信、小红书、X、抖音使用独立透明WebP，保留白色贴纸边和撕贴交互。
 
-| Level | Name | Value | Purpose |
-|-------|------|-------|---------|
-| 1 | Sky Wash | `#dceeff` | Hero and primary section background — pale blue pastel |
-| 2 | Paper White | `#ffffff` | Card surfaces, nav, outlined button fills |
-| 3 | Concrete Gray | `#cccccc` | Secondary section interlude, neutral breathing band |
-| 4 | Sticker Surfaces | `#e9ccff` | Accent card fills — lavender pastel |
+桌面舞台最大1440px、比例1440:810。≤640px舞台620px高，人物宽130%、left −15%、top 100px；社交贴纸按独立位置布局。元素的透明边缘允许局部裁切，但实际标签应保持可识别、可点击。撕纸过渡手机高度140px。
 
-## Imagery
+微信复制后显示反馈胶囊：手机宽 `calc(100vw - 32px)`、最大430px、高136px，文字可换行，微信号允许断词。
 
-The visual language is dominated by 3D-rendered blue ribbons — a single signature motif that appears as a grainy, inflatable tubular form in Electric Blue (#4da2ff), wrapping around or behind display text in every section. Decorative 2D stickers (rocket, gold coin, green checkmark, purple wallet) float around headlines like physical cut-outs pinned to a board, each with a 1px black outline. No photography appears anywhere. No traditional illustration grids — everything is collage-like and asymmetrically placed. The 3D ribbons do the heavy atmospheric lifting; stickers add playfulness; the rest is type and color.
+## 6. 动效与可访问性
 
-## Layout
+- 桌面首屏按介绍→姓名→AI→Vibe→社交图标顺序入场，常规0.24秒，`power2.out`，小幅位移或缩放。
+- 通用滚动揭示：0.4秒、纵向14px、stagger 0.1秒。
+- 锚点滚动使用GSAP，支持用户滚轮、触摸和键盘中断，完成后转移焦点。
+- 首屏流体仅用于精确指针设备，手机及减少动态效果模式不加载特效。
+- `prefers-reduced-motion: reduce` 时关闭过渡，经历区各层自然显示；所有层限制100%宽度且取消旧最小高度，防止横向溢出。
+- 聚焦样式基准为3px蓝色outline、5px offset；弹窗与特殊组件有局部覆盖。
+- 保留跳到内容链接、sr-only文本、dialog语义、图片替代文本和按钮标签。纯装饰图片不重复朗读。
 
-Full-bleed scroll-based layout with no sidebar or persistent container. The marquee banner and a minimal top nav (logo left, pill nav center, filled CTA right) persist at the top. Each section is a full-viewport color band (#dceeff → #ffffff → #cccccc) with oversized Lateral display text centered or left-aligned, wrapped by 3D blue ribbons. Content arrangement is deliberately loose and collage-like rather than grid-locked: stickers overlap display type, ribbons cross behind text, and the QR card sits off-center in the secondary section. Vertical rhythm is generous (48px section gaps) but horizontal composition is intentionally asymmetric. The page reads top-to-bottom as three large color bands, each a self-contained poster.
+## 7. 响应式边界
 
-## Agent Prompt Guide
+| 边界 | 作用 |
+| --- | --- |
+| ≤1199px | 内容边距与部分桌面布局收紧 |
+| ≤1023px | 双行导航、平板首屏；≥1024px启用桌面视口首屏与社交图标 |
+| ≤767px | 手机流式布局、弹窗纵向布局、课程可读纸张 |
+| ≤640px | 联系贴纸手机布局 |
+| ≤639px | 展架局部控件与分类弹窗细化规则 |
+| 弹窗面板容器≤659px | 浏览器窗口隐藏辅助工具，仅保留窗口点与地址栏 |
 
-Quick Color Reference:
-- text: #000000
-- background: #ffffff / #dceeff / #cccccc (section-dependent)
-- border: #000000 (1px outlines everywhere)
-- accent: #4da2ff (3D ribbon blue — decorative only)
-- sticker palette: #55db9c, #e9ccff, #fb4903, #ffd731, #5c4ade
-- primary action: #ffffff (filled action)
+不同组件现存断点并不完全一致；维护时先按组件规则核对，不把所有小屏规则擅自合并为一个断点。不得通过隐藏整个页面横向溢出来掩盖内容宽度错误。
 
-Example Component Prompts:
-1. Create a Primary Action Button: #ffffff background, #000000 text, 9999px radius, compact pill padding. Use this filled treatment for the main CTA.
+## 8. 素材与实现映射
 
-2. Build a hero section: #dceeff full-bleed background. Centered Lateral 800 200px #000000 display headline with line-height 0.80. A 3D Electric Blue (#4da2ff) grainy tubular ribbon wrapping behind the text. Tagline below: Aeonik Pro 500 24px #000000, letter-spacing -0.01em. Two ghost buttons beneath: 'Launch Web App' and 'Download for Chrome' — both 1600px radius, 1px #000000 border, #ffffff fill, Aeonik Pro 700 13px 0.032em #000000 text, 10px/12px padding. Decorative stickers (rocket in Ember #fb4903, coin in Sunburst #ffd731, wallet in Voltage Violet #5c4ade) floating around the headline with 1px #000000 outlines, 20px radius, slight rotation.
+| 内容 | 文件或目录 |
+| --- | --- |
+| 主色与字体 | `src/styles/pen-theme.css` |
+| 页面基础布局 | `src/styles/pen-home.css` |
+| 手机覆盖规则 | `src/styles/pen-mobile.css` |
+| 桌面首屏视口适配 | `src/styles/pen-hero-viewport.css` |
+| 经历动效与坐标 | `src/components/ExperienceJourney.*`、`journeyLayers.json` |
+| 展架模型与装饰 | `src/lib/shelfScene.ts`、`shelfDecorations.ts` |
+| 展架与弹窗 | `ArticleShelf3D.*`、`ArticlePreview.*`、`CategoryPreview.*` |
+| 课程舞台与纸张 | `src/components/CourseTypewriter.*` |
+| 联系区域 | `src/components/ContactStickers.*` |
+| 页面动效 | `src/hooks/usePageMotion.ts` |
+| 首屏人物与品牌头像 | `public/assets/pen/hero-girl-neutral.webp`、`brand.webp` |
+| 经历、社交、展架、联系素材 | `public/assets/journey/`、`hero-social/`、`shelf/`、`contact-stickers/` |
+| 字体及使用许可 | `public/fonts/` |
 
-3. Build a QR download card: 20px radius, #5c4ade background, 1px #000000 border. Split layout — left half is a #ffffff QR code square with 8px internal padding; right half shows 'DOWNLOAD' in Aeonik Pro 700 14px 0.032em #ffffff text centered vertically.
+现有颜色、比例和交互以组件实际规则为准。`tailwind-theme.css`与`tokens.css`仍有通用定义，不能将所有声明都当作当前页面正在使用的视觉规范。
 
-4. Build a marquee strip: #000000 full-bleed background, 1px top and bottom #000000 border. Scrolling Aeonik Pro 700 12px 0.032em #ffffff uppercase text repeating a promotional message. No padding inside — text sits flush to the band edges.
+## 9. 复用与验收
 
-5. Build a secondary section: #cccccc full-bleed background. Asymmetric placement: Lateral 800 281px #000000 display text at 0.76 line-height on the left, with a 3D #4da2ff ribbon arcing across the top. A green checkmark sticker (#55db9c fill, 1px #000000 border, 20px radius) on the far left, and a purple wallet sticker (#5c4ade fill, 1px #000000 border, 16px radius) on the far right, both overlapping the display type.
+延展页面时复用主色、中文字体、蓝色标题贴纸、紫色描边胶囊和纸张组件；保持正文可读，避免把现有绝对定位坐标整体复制到新内容区。
 
-## Gradient System
+建议验收320、390、430、700与1440px宽度，同时检查普通模式与减少动态效果模式：无整页横向溢出、导航不遮挡主要内容、文章目录可关闭且链接可访问、课程信息能读完、社交入口可触达。这里是复用后的验收建议，不代表本次重新执行了这些浏览器测试。
 
-No gradients. The 3D ribbon elements carry all dimensional weight, and all flat surfaces (backgrounds, cards, buttons, stickers) use solid fills. This is a hard rule — gradients would undermine the sticker-on-paper aesthetic.
+## 附录：当前主主题原始变量
 
-## Animation Philosophy
-
-The marquee strip scrolls horizontally on a continuous loop. The 3D ribbons are static 3D renders, not animated. Sticker decorations are static. The site reads as a printed collage, not a kinetic experience — motion is restricted to the marquee and minimal hover transitions on buttons.
-
-## Similar Brands
-
-- **Rainbow.me** — Same sticker-on-pastel approach with a multi-color accent palette and rounded pill buttons, though Rainbow leans darker
-- **Phantom Wallet** — Similar pastel hero with oversized display type and decorative 3D elements wrapping behind text
-- **Backpack Wallet** — Shared vivid multi-color sticker palette, rounded card surfaces, and playful 3D decorative elements on a light canvas
-- **Magic Eden** — Same bold display typography with tight leading and full-bleed colored section bands, though Magic Eden uses more photography
-
-## Quick Start
-
-### CSS Custom Properties
+以下为提取时 `pen-theme.css` 的变量快照，便于直接复用。它是基础值，仍需应用前述媒体查询与组件覆盖。
 
 ```css
 :root {
-  /* Colors */
-  --color-carbon: #000000;
-  --color-paper-white: #ffffff;
-  --color-sky-wash: #dceeff;
-  --color-concrete-gray: #cccccc;
-  --color-soft-mist: #e9e9e9;
-  --color-electric-blue: #4da2ff;
-  --color-mint-pop: #55db9c;
-  --color-lavender: #e9ccff;
-  --color-ember: #fb4903;
-  --color-sunburst: #ffd731;
-  --color-voltage-violet: #5c4ade;
-
-  /* Typography — Font Families */
-  --font-lateral: 'Lateral', ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-  --font-aeonik-pro: 'Aeonik Pro', ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-
-  /* Typography — Scale */
-  --text-caption: 12px;
-  --leading-caption: 1.56;
-  --tracking-caption: -0.01px;
-  --text-body-lg: 15px;
-  --leading-body-lg: 1.39;
-  --tracking-body-lg: -0.01px;
-  --text-subheading: 24px;
-  --leading-subheading: 1.2;
-  --tracking-subheading: -0.01px;
-  --text-heading-sm: 30px;
-  --leading-heading-sm: 1.1;
-  --tracking-heading-sm: -0.01px;
-  --text-heading: 64px;
-  --leading-heading: 1;
-  --tracking-heading: -0.01px;
-  --text-display: 200px;
-  --leading-display: 0.8;
-  --tracking-display: 0px;
-  --text-display-lg: 640px;
-  --leading-display-lg: 0.75;
-  --tracking-display-lg: 0px;
-
-  /* Typography — Weights */
-  --font-weight-medium: 500;
-  --font-weight-bold: 700;
-  --font-weight-extrabold: 800;
-
-  /* Spacing */
-  --spacing-unit: 4px;
-  --spacing-4: 4px;
-  --spacing-8: 8px;
-  --spacing-12: 12px;
-  --spacing-16: 16px;
-  --spacing-20: 20px;
-  --spacing-24: 24px;
-  --spacing-28: 28px;
-  --spacing-32: 32px;
-  --spacing-40: 40px;
-  --spacing-44: 44px;
-  --spacing-48: 48px;
-  --spacing-60: 60px;
-  --spacing-80: 80px;
-  --spacing-128: 128px;
-  --spacing-180: 180px;
-  --spacing-224: 224px;
-
-  /* Layout */
-  --page-max-width: 1440px;
-  --section-gap: 48px;
-  --card-padding: 24px;
-  --element-gap: 4-12px;
-
-  /* Border Radius */
-  --radius-2xl: 16px;
-  --radius-2xl-2: 20px;
-  --radius-3xl: 30px;
-  --radius-3xl-2: 40px;
-  --radius-full: 1440px;
-  --radius-full-2: 1500px;
-  --radius-full-3: 1600px;
-
-  /* Named Radii */
-  --radius-nav: 1600px;
-  --radius-body: 30px;
-  --radius-cards: 20px;
-  --radius-pills: 1600px;
-  --radius-buttons: 1600px;
-  --radius-wallet-icon: 16px;
-  --radius-cards-elevated: 40px;
-
-  /* Surfaces */
-  --surface-sky-wash: #dceeff;
-  --surface-paper-white: #ffffff;
-  --surface-concrete-gray: #cccccc;
-  --surface-sticker-surfaces: #e9ccff;
-}
-```
-
-### Tailwind v4
-
-```css
-@theme {
-  /* Colors */
-  --color-carbon: #000000;
-  --color-paper-white: #ffffff;
-  --color-sky-wash: #dceeff;
-  --color-concrete-gray: #cccccc;
-  --color-soft-mist: #e9e9e9;
-  --color-electric-blue: #4da2ff;
-  --color-mint-pop: #55db9c;
-  --color-lavender: #e9ccff;
-  --color-ember: #fb4903;
-  --color-sunburst: #ffd731;
-  --color-voltage-violet: #5c4ade;
-
-  /* Typography */
-  --font-lateral: 'Lateral', ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-  --font-aeonik-pro: 'Aeonik Pro', ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-
-  /* Typography — Scale */
-  --text-caption: 12px;
-  --leading-caption: 1.56;
-  --tracking-caption: -0.01px;
-  --text-body-lg: 15px;
-  --leading-body-lg: 1.39;
-  --tracking-body-lg: -0.01px;
-  --text-subheading: 24px;
-  --leading-subheading: 1.2;
-  --tracking-subheading: -0.01px;
-  --text-heading-sm: 30px;
-  --leading-heading-sm: 1.1;
-  --tracking-heading-sm: -0.01px;
-  --text-heading: 64px;
-  --leading-heading: 1;
-  --tracking-heading: -0.01px;
-  --text-display: 200px;
-  --leading-display: 0.8;
-  --tracking-display: 0px;
-  --text-display-lg: 640px;
-  --leading-display-lg: 0.75;
-  --tracking-display-lg: 0px;
-
-  /* Spacing */
-  --spacing-4: 4px;
-  --spacing-8: 8px;
-  --spacing-12: 12px;
-  --spacing-16: 16px;
-  --spacing-20: 20px;
-  --spacing-24: 24px;
-  --spacing-28: 28px;
-  --spacing-32: 32px;
-  --spacing-40: 40px;
-  --spacing-44: 44px;
-  --spacing-48: 48px;
-  --spacing-60: 60px;
-  --spacing-80: 80px;
-  --spacing-128: 128px;
-  --spacing-180: 180px;
-  --spacing-224: 224px;
-
-  /* Border Radius */
-  --radius-2xl: 16px;
-  --radius-2xl-2: 20px;
-  --radius-3xl: 30px;
-  --radius-3xl-2: 40px;
-  --radius-full: 1440px;
-  --radius-full-2: 1500px;
-  --radius-full-3: 1600px;
+  --pen-font: 'Source Han Sans CN Core', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  --pen-font-latin: 'Inter', 'Source Han Sans CN Core', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  --pen-ink: #151515;
+  --pen-heading-ink: #242126;
+  --pen-body: #625d6d;
+  --pen-muted: #504b59;
+  --pen-white: #fff;
+  --pen-blue: #173ef5;
+  --pen-purple: #6240b1;
+  --pen-purple-border: #8b64dc;
+  --pen-pink: #f9c3e5;
+  --pen-pool: #d3c5fa;
+  --pen-course-bg: #f8f6fe;
+  --pen-sticker-bg: #f5efff;
+  --pen-tag-bg: #efedff;
+  --pen-workflow: #e6dffd;
+  --pen-rule: #e8e3f1;
+  --pen-content-width: 1440px;
+  --pen-gutter: 88px;
+  --pen-header-height: 68px;
+  --pen-hero-height: 735px;
+  --pen-notice-height: 75px;
+  --pen-section-height: 810px;
+  --pen-course-height: 807px;
+  --pen-hairline: 1px;
+  --pen-sticker-line: 1.5px;
+  --pen-radius-pill: 100px;
+  --pen-text-eyebrow: 13px;
+  --pen-text-nav: 20px;
+  --pen-text-body: 21px;
+  --pen-text-button: 22px;
+  --pen-text-positioning: 27px;
+  --pen-text-tag-solid: 30px;
+  --pen-text-brand: 32px;
+  --pen-text-ai: 38px;
+  --pen-text-course-accent: 56px;
+  --pen-text-course: 60px;
+  --pen-text-hero-prefix: 83.6436px;
+  --pen-text-hero-name: 100.7525px;
+  --pen-text-workflow: 112px;
+  --pen-weight-regular: 400;
+  --pen-weight-medium: 500;
+  --pen-weight-semibold: 600;
+  --pen-weight-bold: 700;
+  --pen-weight-heavy: 800;
+  --pen-weight-black: 900;
+  --pen-line-heading: 1.25;
+  --pen-line-body: 1.8;
+  --pen-line-default: 1.45;
+  --pen-tracking-eyebrow: 2px;
+  --pen-space-sm: 8px;
+  --pen-space-md: 16px;
+  --pen-space-lg: 24px;
+  --pen-button-height: 52px;
+  --pen-button-padding: 25px;
+  --pen-arrow-size: 29px;
+  --pen-focus-width: 3px;
+  --pen-focus-offset: 5px;
 }
 ```

@@ -1,0 +1,179 @@
+[
+  {
+    "article_id": 43053419,
+    "reported_count": 118,
+    "retrieved_count": 127,
+    "available_count": 118,
+    "unavailable_count": 9,
+    "missing_count": 0,
+    "extracted_at": "2026-11-17",
+    "raw_url": "comments/43053419.json",
+    "selection_method": "编辑按具体经验、设计取舍、问题与补充价值精选；非按评论赞数排序，不代表整体意见分布",
+    "comments": [
+      {
+        "id": 43053889,
+        "author": "60654",
+        "text": "I'm afraid the author has it backwards. This style of writing didn't start as a font from some company. This is just how you used to be taught to do lettering in a drafting class. The straight lines and simple shapes make it easy to do lettering with pencil or a pen, which is also why all the lines are the same width and all the line caps are rounded. Later on these turned into stencils, which let users do lettering quickly by tracing the pen inside the stencil - and then turned into fonts for use in print. But all that came later. What we have here is just lettering people learned in drafting classes, and which was later used to make stencils and templates.",
+        "url": "https://news.ycombinator.com/item?id=43053889",
+        "parent": 43053419,
+        "time": "2025-02-15 06:43:01+08",
+        "stance": "质疑",
+        "summary_zh": "提出工程制图手写字与字体起源的另一种解释",
+        "translation_zh": "恐怕作者把顺序弄反了。这种书写风格最初并不是某家公司的一套字体，而是过去制图课会教你的写字方式。直线和简单的形状方便用铅笔或钢笔书写，这也解释了为什么所有线条一样粗、末端都是圆的。后来它们演变为字母模板，让人把笔放在模板里描画，就能迅速写字；再后来才变成印刷字体。但那都是之后的事了。这里看到的，只是人们在制图课上学过的字形，之后才被用于制作模板。",
+        "translation_note": "本站中文翻译；保留历史讨论语境",
+        "selection_reason": "提出工程制图手写字与字体起源的另一种解释"
+      },
+      {
+        "id": 43054045,
+        "author": "djsavvy",
+        "text": "The author keeps referring to the font as ugly, but I really enjoy it. The variety of signage I've seen it on (national parks, placards, industrial applications and schematics) evoke a sense of awe in me.",
+        "url": "https://news.ycombinator.com/item?id=43054045",
+        "parent": 43053419,
+        "time": "2025-02-15 07:06:00+08",
+        "stance": "支持",
+        "summary_zh": "使用场景赋予字体独特的情感联想",
+        "translation_zh": "作者一直说这种字体丑，但我很喜欢它。我在国家公园、标牌、工业设施和示意图等各种场合见过它，这些场景会让我产生一种敬畏感。",
+        "translation_note": "本站中文翻译；保留历史讨论语境",
+        "selection_reason": "使用场景赋予字体独特的情感联想"
+      },
+      {
+        "id": 43053763,
+        "author": "jen729w",
+        "text": "You'll enjoy Marcin Wichary's work. He recently travelled Australia and found instances of Gorton everywhere. https://mastodon.online/@mwichary/111700218511462472 https://shifthappens.site/",
+        "url": "https://news.ycombinator.com/item?id=43053763",
+        "parent": 43053419,
+        "time": "2025-02-15 06:23:38+08",
+        "stance": "补充",
+        "summary_zh": "补充作者在澳大利亚的字体观察与著作",
+        "translation_zh": "你会喜欢 Marcin Wichary 的作品。他最近去了澳大利亚，在各处都发现了 Gorton 的身影。相关链接：https://mastodon.online/@mwichary/111700218511462472 和 https://shifthappens.site/ 。",
+        "translation_note": "本站中文翻译；保留历史讨论语境",
+        "selection_reason": "补充作者在澳大利亚的字体观察与著作"
+      }
+    ],
+    "focus_zh": "精选评论从字体的历史来源和使用场景展开：有人认为这些字形与工程制图中的手写规范有关，对文章的起源解释提出不同看法；也有人喜欢它在公园、工业标牌等环境中带来的情感联想，并补充作者在其他地区的字体观察资料。",
+    "focus_keywords": [
+      "字体起源",
+      "工程制图",
+      "环境标识",
+      "情感联想"
+    ]
+  },
+  {
+    "article_id": 41623467,
+    "reported_count": 356,
+    "retrieved_count": 379,
+    "available_count": 356,
+    "unavailable_count": 23,
+    "missing_count": 0,
+    "extracted_at": "2026-11-17",
+    "raw_url": "comments/41623467.json",
+    "selection_method": "编辑按具体经验、设计取舍、问题与补充价值精选；非按评论赞数排序，不代表整体意见分布",
+    "comments": [
+      {
+        "id": 41626494,
+        "author": "jhbruhn",
+        "text": "I would love to get my hands on the CAD-Files to fit my Pixel 9 Pro to this case. Also, has anyone found a nice solution for a \"Standby Mode\" Equivalent for Android? I tried a Daydream-Screensaver, but with that my phone get really hot and it also was very bright.",
+        "url": "https://news.ycombinator.com/item?id=41626494",
+        "parent": 41623467,
+        "time": "2024-09-23 22:26:59+08",
+        "stance": "补充",
+        "summary_zh": "提出适配其他手机与待机模式的实际需求",
+        "translation_zh": "我很想拿到 CAD 文件，好把这个外壳改到适合我的 Pixel 9 Pro。另外，有人找到 Android 上好用的“待机模式”替代方案了吗？我试过 Daydream 屏保，但手机会变得很热，屏幕也很亮。",
+        "translation_note": "本站中文翻译；保留历史讨论语境",
+        "selection_reason": "提出适配其他手机与待机模式的实际需求"
+      },
+      {
+        "id": 41626533,
+        "author": "piyuv",
+        "text": "How do you take the phone out? Push the camera bump from its back? Also, nice design, but the word “inspired” is doing some heavy lifting.",
+        "url": "https://news.ycombinator.com/item?id=41626533",
+        "parent": 41623467,
+        "time": "2024-09-23 22:29:55+08",
+        "stance": "质疑",
+        "summary_zh": "追问取出手机的方式与设计借鉴的程度",
+        "translation_zh": "手机要怎么取出来？从背面推摄像头凸起吗？另外，设计不错，不过“受启发”这个词在这里承担了不少解释工作。",
+        "translation_note": "本站中文翻译；保留历史讨论语境",
+        "selection_reason": "追问取出手机的方式与设计借鉴的程度"
+      },
+      {
+        "id": 41626603,
+        "author": "andrewmcwatters",
+        "text": "I remember when Apple sold standing docks with their iPods. In another world, this would have easily been an Apple accessory. And for the same reason the author built it.",
+        "url": "https://news.ycombinator.com/item?id=41626603",
+        "parent": 41623467,
+        "time": "2024-09-23 22:34:42+08",
+        "stance": "支持",
+        "summary_zh": "从苹果旧款底座看到配件设计的合理性",
+        "translation_zh": "我还记得苹果曾给 iPod 销售直立式底座。在另一个世界里，这完全可以成为苹果官方配件，而且原因就和作者制作它的原因一样。",
+        "translation_note": "本站中文翻译；保留历史讨论语境",
+        "selection_reason": "从苹果旧款底座看到配件设计的合理性"
+      }
+    ],
+    "focus_zh": "精选评论把注意力放在底座的实际使用和设计借鉴上：有人希望获得 CAD 文件以适配其他手机，并讨论待机模式的发热、亮度问题；有人追问手机如何取出，以及“受启发”的边界；也有人从苹果过去的配件中看到这种底座设计的合理性。",
+    "focus_keywords": [
+      "使用细节",
+      "设备适配",
+      "设计借鉴",
+      "配件设计"
+    ]
+  },
+  {
+    "article_id": 23525648,
+    "reported_count": 54,
+    "retrieved_count": 55,
+    "available_count": 54,
+    "unavailable_count": 1,
+    "missing_count": 0,
+    "extracted_at": "2026-11-17",
+    "raw_url": "comments/23525648.json",
+    "selection_method": "编辑按具体经验、设计取舍、问题与补充价值精选；非按评论赞数排序，不代表整体意见分布",
+    "comments": [
+      {
+        "id": 23527153,
+        "author": "lovasoa",
+        "text": "Excalidraw is pretty cool, but its main drawback is that is has no backend. The drawings cannot be persisted to the server, and you cannot collaborate with someone on a drawing unless you are both connected at the same time. I maintain another opensource whiteboard web application that has a slightly different set of features, but allows persisting drawings to the server. It's called WBO : - https://wbo.ophir.dev/",
+        "url": "https://news.ycombinator.com/item?id=23527153",
+        "parent": 23525648,
+        "time": "2020-06-15 21:37:42+08",
+        "stance": "质疑",
+        "summary_zh": "指出当时版本的服务端持久保存与异步协作限制",
+        "translation_zh": "Excalidraw 很酷，但它的主要缺点是没有后端。图画无法持久保存在服务器上，除非双方同时在线，否则也无法和别人一起协作绘图。我维护着另一个开源白板网页应用，功能略有不同，但可以把图画持久保存在服务器上。它叫 WBO：https://wbo.ophir.dev/ 。",
+        "translation_note": "本站中文翻译；保留历史讨论语境",
+        "selection_reason": "指出当时版本的服务端持久保存与异步协作限制"
+      },
+      {
+        "id": 23527160,
+        "author": "zwischenzug",
+        "text": "I found the default font has the problematic side-effect that when shared through a zoom/google meet type platform, the 'handwriting' becomes illegible. This has annoyed me a lot at $company, which uses it widely.",
+        "url": "https://news.ycombinator.com/item?id=23527160",
+        "parent": 23525648,
+        "time": "2020-06-15 21:38:34+08",
+        "stance": "质疑",
+        "summary_zh": "手写字体在屏幕共享时可能变得难以辨认",
+        "translation_zh": "我发现默认字体有个不太好的副作用：通过 Zoom、Google Meet 这类平台分享时，“手写字”会变得难以辨认。我们公司广泛使用它，这件事让我很困扰。",
+        "translation_note": "本站中文翻译；保留历史讨论语境",
+        "selection_reason": "手写字体在屏幕共享时可能变得难以辨认"
+      },
+      {
+        "id": 23528690,
+        "author": "golem14",
+        "text": "Neat! I wonder if there is a way to modify something like xfig to output in hand drawn \"look\". Collaborative editing is of course also very good and tools like xfig don't have it. I guess I'm wondering aloud if it makes sense to see \"hand drawn look\", collaborative editing and cloud storage/saas as orthogonal issues.",
+        "url": "https://news.ycombinator.com/item?id=23528690",
+        "parent": 23525648,
+        "time": "2020-06-15 23:50:04+08",
+        "stance": "补充",
+        "summary_zh": "建议把手绘风格、协作和云存储分别看待",
+        "translation_zh": "不错！我在想，能不能修改 xfig 这样的工具，让它输出“手绘”外观。当然，协作编辑也很好，而 xfig 这类工具没有这个功能。我大概是在边想边说：把“手绘外观”、协作编辑和云存储／SaaS 看作互相独立的问题，是不是更合理。",
+        "translation_note": "本站中文翻译；保留历史讨论语境",
+        "selection_reason": "建议把手绘风格、协作和云存储分别看待"
+      }
+    ],
+    "focus_zh": "精选评论围绕白板协作和表达效果展开：有人指出当时版本在服务端保存和异步协作上的限制，也有人反映手写字体在屏幕共享时难以辨认。讨论进一步提出，手绘风格、协作编辑与云端存储可以分别看待，不必绑定为同一种产品方案。",
+    "focus_keywords": [
+      "白板协作",
+      "持久保存",
+      "字体可读性",
+      "产品能力"
+    ]
+  }
+]

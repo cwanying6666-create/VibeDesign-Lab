@@ -1,11 +1,13 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 import ScrollStack, { ScrollStackItem } from './react-bits/ScrollStack';
 import './SectionStack.css';
+import { useMediaQuery } from '../hooks/useMediaQuery';
 
 /** One page scrollbar; each section keeps its natural reading height. */
 export function SectionStack({ introduction, articles, course }: { introduction: ReactNode; articles: ReactNode; course: ReactNode }) {
   const host = useRef<HTMLDivElement>(null);
   const [top, setTop] = useState(86);
+  const mobile = useMediaQuery('(max-width: 767px)');
   useEffect(() => {
     const header = document.querySelector('.pen-header-shell');
     if (!header) return;
@@ -18,7 +20,7 @@ export function SectionStack({ introduction, articles, course }: { introduction:
     return () => observer.disconnect();
   }, []);
   return <div ref={host} className="pen-section-stack">
-    <ScrollStack
+    {mobile ? <div className="pen-mobile-sections">{introduction}{articles}<div className="shelf-course-paper" aria-hidden="true" />{course}</div> : <><ScrollStack
       useWindowScroll
       smoothScroll={false}
       snap={false}
@@ -31,8 +33,6 @@ export function SectionStack({ introduction, articles, course }: { introduction:
       holdDistance={0}
     >
       <ScrollStackItem itemClassName="pen-stack-introduction">{introduction}</ScrollStackItem>
-      <ScrollStackItem itemClassName="pen-stack-articles">{articles}</ScrollStackItem>
-      <ScrollStackItem itemClassName="pen-stack-course">{course}</ScrollStackItem>
-    </ScrollStack>
+    </ScrollStack><div className="pen-articles-flow">{articles}</div><div className="pen-course-flow"><div className="shelf-course-paper" aria-hidden="true" />{course}</div></>}
   </div>;
 }

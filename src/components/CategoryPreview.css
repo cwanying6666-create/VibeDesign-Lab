@@ -1,0 +1,48 @@
+/* Pen p6lt4z: measured coordinates on a 1440 × 810 artboard.
+   Live scene backdrop intentionally retains the user's later 16px / 22% override. */
+.category-preview { font-family: 'Noto Sans SC', var(--pen-font); font-synthesis: none; }
+.category-preview-layout { grid-template-columns: 420px minmax(0,760px); gap: 70px; width: min(1250px,calc(100% - 80px)); left: -5px; }
+.category-preview-tabs { display: flex; flex-direction: column; gap: 30px; transform: translateY(10px); pointer-events: auto; }
+.category-preview-tabs button { position: relative; width: 100%; height: 92px; padding: 0; border: 0; border-radius: 100px; background: transparent; color: #000; text-align: left; cursor: pointer; font-family: inherit; }
+/* Pen p6lt4z: white pill 420×92 at (90,247), avatar 119×119 at (375,220). */
+.category-preview-tabs button > span:first-child { position: absolute; left: 30px; top: 27px; font-size: 30px; font-weight: 400; line-height: 1.25; }
+.category-preview-tabs strong { position: absolute; left: 83px; top: 21px; font-size: 40px; font-weight: 400; line-height: 1.25; white-space: nowrap; }
+.category-tab-avatar { position: absolute; left: 285px; top: -27px; width: 119px; height: 119px; object-fit: contain; opacity: 0; visibility: hidden; pointer-events: none; }
+.category-preview-tabs button[aria-selected=true] { background: #fff; color: #6240b1; }
+.category-preview-tabs button[aria-selected=true] strong { left: 85px; font-weight: 800; color: #613fb0; }
+.category-preview-tabs button[aria-selected=true] > span:first-child { font-weight: 600; }
+.category-preview-tabs button[aria-selected=true] .category-tab-avatar { opacity: 1; visibility: visible; }
+.category-preview-tabs button:focus-visible { outline: 2px solid #6240b1; outline-offset: 4px; }
+.category-preview-copy { padding: 40px 60px; }
+/* Latest Pen p6lt4z: text x688, 58px row pitch; article titles adjusted to 26px.
+   Purple treatment belongs to hover/focus, not a persistent selected article. */
+.category-preview-rows { height: 354px; overflow-y: auto; scrollbar-width: none; overscroll-behavior: contain; mask-image: linear-gradient(#000 calc(100% - 20px),transparent); }
+.category-preview-rows::-webkit-scrollbar { display: none; }
+.category-preview-rows > a { position: relative; display: block; width: 100%; min-height: 58px; box-sizing: border-box; padding: 0 0 20.5px 48px; color: #151515; text-decoration: none; font: 400 26px/1.25 'Noto Sans SC', var(--pen-font); }
+.category-article-title { display: block; overflow-wrap: anywhere; }
+.category-article-circle { position: absolute; left: 3px; top: 2.25px; width: 28px; height: 28px; box-sizing: border-box; border: 1px solid #00000080; border-radius: 50%; background: transparent; transition: background-color .16s, border-color .16s; }
+.category-preview-rows > a:hover,.category-preview-rows > a:focus-visible { font-weight: 500; color: #613fb0; }
+.category-preview-rows > a:hover .category-article-circle,.category-preview-rows > a:focus-visible .category-article-circle { border-color: #6240b1; background: #f6f0ff; }
+.category-preview-rows > a:focus-visible { outline: 2px solid #d3c5fa; outline-offset: -2px; border-radius: 4px; }
+@media(max-width:1250px) {
+  .category-preview-layout { left: 0; grid-template-columns: minmax(250px,1fr) minmax(0,2fr); gap: 40px; }
+  .category-preview-tabs button { display: flex; align-items: center; gap: 12px; padding: 0 88px 0 20px; }
+  .category-preview-tabs button > span:first-child,.category-preview-tabs strong { position: static; }
+  .category-preview-tabs strong { font-size: 28px; }
+  .category-preview-tabs button > span:first-child { font-size: 22px; }
+  .category-tab-avatar { left: auto; right: 4px; top: -8px; width: 88px; height: 100px; }
+  .category-preview-copy { padding: 36px; }
+  .category-preview-rows > a { font-size: 26px; }
+}
+@media(max-width:639px) {
+  .category-preview-layout { width: calc(100% - 32px); gap: 24px; }
+  .category-preview-tabs { flex-direction: row; gap: 6px; width: 100%; transform: none; }
+  .category-preview-tabs button { justify-content: center; gap: 5px; height: auto; min-height: 48px; padding: 10px 5px 40px; }
+  .category-preview-tabs strong { font-size: 13px; white-space: normal; }
+  .category-preview-tabs button > span:first-child { font-size: 11px; }
+  .category-tab-avatar { left: calc(50% - 22px); right: auto; top: auto; bottom: -4px; width: 44px; height: 44px; }
+  .category-preview-copy { padding: 28px 24px; }
+  .category-preview-rows { height: min(320px,45svh); }
+  .category-preview-rows > a { font-size: 19px; min-height: 58px; padding-bottom: 20px; }
+
+}

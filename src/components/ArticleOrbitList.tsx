@@ -1,11 +1,10 @@
 import { useEffect, useRef, useState } from 'react';
 import type { CSSProperties } from 'react';
-import { folderCollections } from '../content';
-import { feishuArchive } from '../feishuArchive';
+import { shelfGroups } from '../lib/shelfArticles';
 import './ArticleOrbitList.css';
 
-const articles = folderCollections.flatMap(collection => [...(collection.articles ?? []), ...(feishuArchive[collection.id] ?? [])].map(article => ({
-  ...article, category: collection.id, categoryTitle: collection.title, theme: collection.theme,
+const articles = shelfGroups.flatMap(group => group.articles.map(article => ({
+  ...article, theme: group.theme,
 })));
 
 /** The archive and the interactive constellation share the folder collection data. */
@@ -92,7 +91,7 @@ export function ArticleOrbitList() {
   return <div className="article-archive">
     <div className="article-archive-copy">
       <div className="article-archive-filters" role="group" aria-label="文章分类">
-        {[{ id: 'all', title: '全部' }, ...folderCollections].map(group => <button key={group.id} type="button" aria-pressed={category === group.id} onClick={() => { setCategory(group.id); setHighlight(null); }}>
+        {[{ id: 'all', title: '全部' }, ...shelfGroups].map(group => <button key={group.id} type="button" aria-pressed={category === group.id} onClick={() => { setCategory(group.id); setHighlight(null); }}>
           {group.title}<span>{String(group.id === 'all' ? articles.length : articles.filter(a => a.category === group.id).length).padStart(2,'0')}</span>
         </button>)}
       </div>
@@ -100,7 +99,7 @@ export function ArticleOrbitList() {
         {visible.map((article, index) => <a key={article.href} href={article.href} target="_blank" rel="noopener noreferrer" className={highlight === article.href ? 'is-highlighted' : ''} onMouseEnter={() => setHighlight(article.href)} onMouseLeave={() => setHighlight(null)} onFocus={() => setHighlight(article.href)} onBlur={() => setHighlight(null)}>
           <span className="archive-row-number">{String(index + 1).padStart(2,'0')}</span>
           <span className="archive-row-copy"><strong>{article.title}</strong><span>{article.categoryTitle}</span></span>
-          <img src="/assets/pen/A3DCXM.png" alt="" aria-hidden="true" />
+          <img src="/assets/pen/A3DCXM.webp" alt="" aria-hidden="true" />
         </a>)}
       </div>
       <div className="article-archive-footer"><span>显示 {String(visible.length).padStart(2,'0')} / {String(articles.length).padStart(2,'0')} 篇文章</span><span>LEARN · MAKE · SHARE</span></div>

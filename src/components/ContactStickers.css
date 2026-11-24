@@ -1,0 +1,57 @@
+.contact-stickers { position: relative; overflow: hidden; background: #fff; scroll-margin-top: 0; }
+.contact-sticker-stage { position: relative; width: 100%; max-width: 1440px; aspect-ratio: 1440 / 810; margin-inline: auto; isolation: isolate; }
+.contact-sticker-stage h2 { position: absolute; z-index: -1; top: 1%; left: 0; width: 100%; margin: 0; color: transparent; background: linear-gradient(180deg, #fac3e6, #fac3e61a); background-clip: text; -webkit-background-clip: text; font-family: var(--pen-font), sans-serif; font-size: clamp(52px, 10.42vw, 150px); font-weight: 900; line-height: 1.25; letter-spacing: -0.035em; text-align: center; white-space: nowrap; }
+.contact-sticker-glow { position: absolute; inset: 17% 17% 12%; z-index: -1; pointer-events: none; }
+.contact-sticker-glow i { position: absolute; width: 63%; height: 90%; border-radius: 50%; filter: blur(50px); }
+.contact-sticker-glow i:first-child { left: 0; top: 0; background: #f9c3e570; transform: rotate(25deg); }
+.contact-sticker-glow i:last-child { right: -3%; top: 9%; background: #d3c5fa80; transform: rotate(-14deg); }
+.contact-sticker { position: absolute; display: block; padding: 0; margin: 0; border: 0; background: transparent; text-decoration: none; cursor: pointer; transform-origin: top left; -webkit-tap-highlight-color: transparent; }
+.contact-sticker:focus-visible { outline: 2px dashed #6240b1; outline-offset: -15px; border-radius: 35%; }
+.contact-sticker-art { position: relative; width: 100%; height: 100%; pointer-events: none; }
+.contact-sticker-poster { width: 100%; height: 100%; display: block; object-fit: contain; pointer-events: none; }
+.contact-sticker-poster.is-ready { opacity: 0; }
+.contact-sticker .sticker-peel-hit { cursor: pointer; }
+.contact-sticker-portrait { left: 18.333%; top: 13.58%; width: 62.5%; z-index: 1; }
+.contact-sticker-wechat { left: 4.481132%; top: 20.370370%; width: 31.666667%; transform: rotate(10.337746deg); z-index: 2; }
+.contact-sticker-xiaohongshu { left: 63.025784%; top: 26.913580%; width: 41.250000%; transform: rotate(5.654841deg); z-index: 2; }
+.contact-sticker-x { left: 6.597222%; top: 61.540603%; width: 29.375000%; transform: rotate(-3.860413deg); z-index: 2; }
+.contact-sticker-douyin { left: 54.375000%; top: 67.720329%; width: 34.652778%; transform: rotate(-7.894185deg); z-index: 2; }
+.contact-sticker-art.is-peeled { animation: sticker-detach 1.8s both; }
+@keyframes sticker-detach { 0%, 20% { transform: none; opacity: 1; } 38%, 78% { transform: translate(25px, -75px) rotate(12deg) scale(.9); opacity: 0; } 79% { transform: translateY(12px) scale(.98); opacity: 0; } 100% { transform: none; opacity: 1; } }
+.contact-sticker-status { position: absolute; bottom: 2%; left: 5%; width: 90%; margin: 0; text-align: center; color: #6240b1; font-size: 14px; user-select: text; }
+@media (max-width: 640px) {
+  .contact-sticker-stage { aspect-ratio: auto; height: 660px; }
+  .contact-sticker-stage h2 { top: 28px; font-size: 12vw; letter-spacing: -.04em; }
+  .contact-sticker-glow { inset: 100px -25% 100px; }
+  .contact-sticker-portrait { width: 160%; left: -30%; top: 100px; }
+  .contact-sticker-wechat { width: 80%; left: -16%; top: 65px; }
+  .contact-sticker-xiaohongshu { width: 88%; left: 38%; top: 310px; }
+  .contact-sticker-x { width: 76%; left: -10%; top: 415px; }
+  .contact-sticker-douyin { width: 84%; left: 36%; top: 460px; }
+  .contact-sticker-status { bottom: 16px; font-size: 12px; }
+}
+@media (prefers-reduced-motion: reduce) { .contact-sticker-art.is-peeled { animation: none; } }
+
+/* A full-width torn paper transition adds breathing room after the course. */
+.contact-paper-tear {
+  position: relative;
+  overflow: hidden;
+  display: block;
+  width: 100%;
+  height: clamp(170px, 18vw, 260px);
+  background: #fff url('/assets/contact-stickers/torn-paper.svg') center / 100% 100% no-repeat;
+  pointer-events: none;
+}
+@media (max-width: 640px) {
+  .contact-paper-tear { height: 140px; background-size: 180% 100%; }
+}
+
+/* Keep the social labels inside a phone's touchable area. */
+@media (max-width: 640px) {
+  .contact-sticker-stage { height: 620px; }
+  .contact-sticker-portrait { width: 130%; left: -15%; top: 100px; }
+  .contact-sticker-wechat { width: 64%; left: -5%; top: 85px; }
+  .contact-sticker-xiaohongshu { width: 76%; left: 25%; top: 295px; }
+  .contact-sticker-x { width: 62%; left: -3%; top: 405px; }
+  .contact-sticker-douyin { width: 68%; left: 32%; top: 460px; }
+}

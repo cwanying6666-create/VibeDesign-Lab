@@ -4,7 +4,7 @@ import { coursePrintout } from '../content';
 import { useMediaQuery } from '../hooks/useMediaQuery';
 import './CourseTypewriter.css';
 
-const MACHINE = '/assets/pen/typewriter.png';
+const MACHINE = '/assets/pen/typewriter.webp';
 const DESIGN_WIDTH = 680;
 const IMAGE_WIDTH = 1536;
 const IMAGE_HEIGHT = 1024;
@@ -156,10 +156,6 @@ export function CourseTypewriter({ showFullRequest = 0 }: { showFullRequest?: nu
     if (showFullRequest > 0) finishPrinting.current();
   }, [showFullRequest, loaded, reducedMotion]);
 
-  const accessibleText = [coursePrintout.title,
-    ...coursePrintout.sections.flatMap(section => [section.heading, ...section.lines, section.outcome].filter(Boolean)),
-    ...coursePrintout.statistics].join('\n');
-
   return <div id="course-printout" tabIndex={-1} className="course-printer" style={{ '--printer-aspect': DESIGN_WIDTH / totalHeight } as CSSProperties}>
     <div ref={frame} className="course-printer-frame" style={{ height: totalHeight * scale }} data-print-state="idle">
       <div className="course-printer-scene" style={{ transform: `translateX(-50%) scale(${scale})`, '--paper-slot': `${slot}px` } as CSSProperties}>
@@ -176,7 +172,7 @@ export function CourseTypewriter({ showFullRequest = 0 }: { showFullRequest?: nu
           </article>
         </div>
         <div className="course-machine" ref={machine}>
-          <img src={MACHINE} alt="奶油白与浅紫色复古打字机，课程介绍从滚轴后逐行升起" onLoad={() => setLoaded(true)} onError={() => setLoaded(true)} />
+          <img loading="lazy" decoding="async" src={MACHINE} alt="奶油白与浅紫色复古打字机，课程介绍从滚轴后逐行升起" onLoad={() => setLoaded(true)} onError={() => setLoaded(true)} />
           <div className="course-keys" aria-hidden="true">{keys.map((key, i) => <i className="course-key" data-key={key.letter} key={i} style={{
             left: `${key.x / IMAGE_WIDTH * 100}%`, top: `${key.y / IMAGE_HEIGHT * 100}%`, width: `${key.width / IMAGE_WIDTH * 100}%`, height: `${key.height / IMAGE_HEIGHT * 100}%`,
             backgroundImage: `url(${MACHINE})`, backgroundSize: `${IMAGE_WIDTH / key.width * 100}% ${IMAGE_HEIGHT / key.height * 100}%`,
@@ -186,6 +182,14 @@ export function CourseTypewriter({ showFullRequest = 0 }: { showFullRequest?: nu
         </div>
       </div>
     </div>
-    <div className="sr-only">{accessibleText}</div>
+    <div className="course-readable-summary sr-only">
+      <h3>{coursePrintout.title}</h3>
+      {coursePrintout.sections.map(section => <section key={section.heading}>
+        <h4>{section.heading}</h4>
+        {section.lines.map(line => <p key={line}>{line}</p>)}
+        {section.outcome && <p>{section.outcome}</p>}
+      </section>)}
+      <div className="course-readable-stats">{coursePrintout.statistics.map(stat => <p key={stat}>{stat}</p>)}</div>
+    </div>
   </div>;
 }

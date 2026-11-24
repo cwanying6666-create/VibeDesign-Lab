@@ -1,0 +1,38 @@
+/* Desktop only; retain the existing mobile and tablet layout. */
+@media (min-width: 1024px) {
+/* The fixed header overlays this section: count it inside the viewport once. */
+.pen-hero {
+  --hero-notice: 56px;
+  --hero-viewport: 100vh;
+  --hero-room: calc(var(--hero-viewport) - var(--hero-notice) - var(--pen-header-height));
+  --hero-person-height: min(760px, calc(var(--hero-room) * .75 + 32px), calc(90vw * 1.2585));
+  --hero-head-top: calc(var(--hero-viewport) - var(--hero-notice) - var(--hero-person-height) + 32px);
+  --hero-title-top: calc(var(--hero-head-top) - 64px);
+  height: var(--hero-viewport);
+  display: flex;
+  flex-direction: column;
+}
+@supports (height: 100dvh) { .pen-hero { --hero-viewport: 100dvh; } }
+.pen-hero .pen-hero-surface { flex: 1; min-height: 0; }
+.pen-hero .pen-hero-stage { width: 100%; height: 100%; }
+.pen-hero .pen-announcement { flex: 0 0 var(--hero-notice); height: var(--hero-notice); }
+.pen-hero .pen-hero-person {
+  top: auto;
+  bottom: -32px;
+  height: var(--hero-person-height);
+  width: calc(var(--hero-person-height) * .7946);
+  left: calc(50% - var(--hero-person-height) * .3973);
+}
+.pen-hero .pen-hero-title { top: var(--hero-title-top); }
+.pen-hero .pen-positioning { top: calc(var(--hero-title-top) - 68px); }
+.pen-hero .pen-ai-sticker { top: calc(var(--hero-head-top) + var(--hero-person-height) * .12); }
+.pen-hero .pen-vibe-sticker { top: calc(var(--hero-head-top) + var(--hero-person-height) * .25); }
+/* Compact type leaves room for the portrait on short desktop windows. */
+@media (min-width: 768px) and (max-height: 700px) {
+  .pen-hero .pen-title-prefix { font-size: 42px; }
+  .pen-hero .pen-title-name { font-size: 52px; }
+  .pen-hero { --hero-title-top: calc(var(--hero-head-top) - 50px); }
+  .pen-hero .pen-positioning { top: calc(var(--hero-title-top) - 48px); font-size: 18px; }
+}
+
+}

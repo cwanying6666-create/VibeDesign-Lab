@@ -1,0 +1,9 @@
+/* IP.pen colors; geometry and typography inherit the default header rules. */
+.pen-header-shell[data-immersive] { isolation: isolate; background: transparent; border-bottom-color: transparent; -webkit-backdrop-filter: none; backdrop-filter: none; color: #fff; }
+.pen-header-shell[data-immersive]::before { content: ''; position: absolute; z-index: -1; inset: 0 0 auto; height: 210px; background: linear-gradient(180deg, #32115bcc 0%, #6240b166 45%, #6240b100 100%); pointer-events: none; }
+.pen-header-shell[data-immersive] .pen-brand img { border-radius: 50%; }
+.pen-header-shell[data-immersive] .pen-header nav a { color: #ffffffbb; }
+.pen-header-shell[data-immersive] .pen-header nav a[aria-current="location"], .pen-header-shell[data-immersive] .pen-header nav a:hover { color: #fff; font-weight: var(--pen-weight-bold); text-decoration: none; }
+.pen-header-shell[data-immersive] .pen-header nav a::after { display: none; }
+.pen-header-shell[data-immersive] .pen-knowledge-link { background: #ffffff12; border-color: #ffffff88; color: #fff; }
+.pen-header-shell[data-immersive] .pen-knowledge-link:hover { background: #ffffff28; border-color: #fff; }

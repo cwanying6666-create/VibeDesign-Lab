@@ -1,0 +1,22 @@
+.hero-social { display: none; }
+@media (min-width: 1024px) {
+  .hero-social {
+    position: absolute; right: 40px; bottom: 40px; z-index: 3;
+    display: flex; align-items: center; gap: 20px;
+  }
+  .hero-social-item { position: relative; }
+  .hero-social-button {
+    position: relative; display: block; width: 60px; height: 60px;
+    padding: 0; border: 0; border-radius: 50%; background: transparent;
+    cursor: pointer; text-decoration: none; -webkit-tap-highlight-color: transparent;
+  }
+  .hero-social-art {
+    position: absolute; inset: 0; display: block; width: 60px; height: 60px;
+    pointer-events: none; transition: opacity .15s ease;
+  }
+  .hero-social-art-hover { opacity: 0; }
+  .hero-social-button:is(:hover,:focus-visible) .hero-social-art-default { opacity: 0; }
+  .hero-social-button:is(:hover,:focus-visible) .hero-social-art-hover { opacity: 1; }
+  .hero-social-button:focus-visible { outline: 2px solid #6240b1; outline-offset: 4px; }
+}
+@media (prefers-reduced-motion: reduce) { .hero-social-art { transition: none; } }

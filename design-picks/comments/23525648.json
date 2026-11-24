@@ -1,0 +1,780 @@
+{
+  "article_id": 23525648,
+  "source": "local Hacker News monthly snapshots",
+  "extracted_at": "2026-11-17",
+  "reported_count": 54,
+  "retrieved_count": 55,
+  "available_count": 54,
+  "unavailable_count": 1,
+  "missing_ids": [],
+  "comments": [
+    {
+      "id": 23526477,
+      "parent": 23525648,
+      "kids": [
+        23526579
+      ],
+      "author": "EwanToo",
+      "html": "This blog post on their multi-user support is pretty interesting<p><a href=\"https:&#x2F;&#x2F;blog.excalidraw.com&#x2F;building-excalidraw-p2p-collaboration-feature&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;blog.excalidraw.com&#x2F;building-excalidraw-p2p-collabor...</a>",
+      "text": "This blog post on their multi-user support is pretty interesting https://blog.excalidraw.com/building-excalidraw-p2p-collabor...",
+      "deleted": false,
+      "dead": false,
+      "time": "2020-06-15 20:12:14+08",
+      "depth": 1,
+      "url": "https://news.ycombinator.com/item?id=23526477"
+    },
+    {
+      "id": 23526534,
+      "parent": 23525648,
+      "kids": [
+        23526604,
+        23527688
+      ],
+      "author": "Terretta",
+      "html": "&gt; <i>Excalidraw is a whiteboard tool that lets you easily sketch diagrams that have a hand-drawn feel to them</i><p>In general, don’t whiteboard sketches have a hand-drawn feel?<p>Seems like the trick would be a tool to give diagramming tools a hand-drawn whiteboard sketch feel, or take hand-drawn whiteboard sketches and give them a diagramming feel.<p>Could be neat to put this engine behind e.g. graphviz&#x2F;dot, for instance, a la “sketch viz”:<p><a href=\"https:&#x2F;&#x2F;sketchviz.com&#x2F;new\" rel=\"nofollow\">https:&#x2F;&#x2F;sketchviz.com&#x2F;new</a><p>Or for the real parlor trick, emit a literally hand drawn whiteboard sketch in dot!<p>PS. Many contributions to graphviz needed:<p><a href=\"https:&#x2F;&#x2F;graphviz.gitlab.io&#x2F;doc&#x2F;todo.html\" rel=\"nofollow\">https:&#x2F;&#x2F;graphviz.gitlab.io&#x2F;doc&#x2F;todo.html</a>",
+      "text": "> Excalidraw is a whiteboard tool that lets you easily sketch diagrams that have a hand-drawn feel to them In general, don’t whiteboard sketches have a hand-drawn feel? Seems like the trick would be a tool to give diagramming tools a hand-drawn whiteboard sketch feel, or take hand-drawn whiteboard sketches and give them a diagramming feel. Could be neat to put this engine behind e.g. graphviz/dot, for instance, a la “sketch viz”: https://sketchviz.com/new Or for the real parlor trick, emit a literally hand drawn whiteboard sketch in dot! PS. Many contributions to graphviz needed: https://graphviz.gitlab.io/doc/todo.html",
+      "deleted": false,
+      "dead": false,
+      "time": "2020-06-15 20:19:53+08",
+      "depth": 1,
+      "url": "https://news.ycombinator.com/item?id=23526534"
+    },
+    {
+      "id": 23526579,
+      "parent": 23526477,
+      "kids": [],
+      "author": "GrumpyNl",
+      "html": "They are describing the Github problem.",
+      "text": "They are describing the Github problem.",
+      "deleted": false,
+      "dead": false,
+      "time": "2020-06-15 20:27:20+08",
+      "depth": 2,
+      "url": "https://news.ycombinator.com/item?id=23526579"
+    },
+    {
+      "id": 23526593,
+      "parent": 23525648,
+      "kids": [],
+      "author": "renke1",
+      "html": "It&#x27;s also embeddable [0]. I can imagine a few use cases where that&#x27;s useful.<p>[0]: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;excalidraw&#x2F;excalidraw-embed\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;excalidraw&#x2F;excalidraw-embed</a>",
+      "text": "It's also embeddable [0]. I can imagine a few use cases where that's useful. [0]: https://github.com/excalidraw/excalidraw-embed",
+      "deleted": false,
+      "dead": false,
+      "time": "2020-06-15 20:29:55+08",
+      "depth": 1,
+      "url": "https://news.ycombinator.com/item?id=23526593"
+    },
+    {
+      "id": 23526596,
+      "parent": 23525648,
+      "kids": [
+        23527266
+      ],
+      "author": "paulgb",
+      "html": "I enjoyed this recent talk from its creator:<p><a href=\"https:&#x2F;&#x2F;youtu.be&#x2F;fix2-SynPGE\" rel=\"nofollow\">https:&#x2F;&#x2F;youtu.be&#x2F;fix2-SynPGE</a>",
+      "text": "I enjoyed this recent talk from its creator: https://youtu.be/fix2-SynPGE",
+      "deleted": false,
+      "dead": false,
+      "time": "2020-06-15 20:30:14+08",
+      "depth": 1,
+      "url": "https://news.ycombinator.com/item?id=23526596"
+    },
+    {
+      "id": 23526604,
+      "parent": 23526534,
+      "kids": [
+        23527157,
+        23527180
+      ],
+      "author": "ghaff",
+      "html": "Nirvana for me is a tool that takes my really sloppy sketches and writing and converts it to something that looks like an actual sketch artist drew it. Maybe pick different styles. No idea how one would go about doing that though.<p>(TBH, it would probably be a case of it being better to just hire an artist.)",
+      "text": "Nirvana for me is a tool that takes my really sloppy sketches and writing and converts it to something that looks like an actual sketch artist drew it. Maybe pick different styles. No idea how one would go about doing that though. (TBH, it would probably be a case of it being better to just hire an artist.)",
+      "deleted": false,
+      "dead": false,
+      "time": "2020-06-15 20:31:21+08",
+      "depth": 2,
+      "url": "https://news.ycombinator.com/item?id=23526604"
+    },
+    {
+      "id": 23526901,
+      "parent": 23525648,
+      "kids": [
+        23526946
+      ],
+      "author": "jonpurdy",
+      "html": "For quick sketches during sprint planning meetings or design sessions, I started using Witeboard.com a couple of years ago but have been experimenting with Excalidraw for the past two months.<p>TL;DR: I still tend to use Witeboard.com for quick sketches, but if I plan on doing something more complicated and not time-sensitive I use Excalidraw.<p>What I like about Witeboard.com:<p>- fast to load and easy to get started<p>- quick keys (t: typing, p: pencil)<p>- pencil modifier keys: hold down l to switch from free drawing to drawing a line, or r to draw a rectangle<p>Dislike about Witeboard.com:<p>- It&#x27;s like MS Paint, once the pixels are drawn you can&#x27;t move them around (despite being vectors (I assume, infinitely zoomable))<p>What I like about Excalidraw:<p>- Can move shapes around (fixes biggest gripe with Witeboard.com)<p>- Sloppiness levels: Artist is what I use and is PERFECT for my needs, but nice to have options for other users<p>- Also has quick keys (8: typing, 7: pencil)<p>- Exports editable drawing as a file, not saved in cloud. So you can just import that file again and not rely on saving the URL.<p>Dislike about Excalidraw:<p>- Preventing me from switching to it: once a tool (ie. pencil) is used for a stroke, it reverts back to mouse cursor (I&#x27;d rather have it stay as pencil and hit 1 for it to switch to a cursor)<p>- Majorly annoying: the open&#x2F;save&#x2F;color&#x2F;stroke palette in top left is too similar to a square ratio, so it blocks a corner of the image<p>If those two dislikes were fixed, I&#x27;d likely switch to it fulltime. For both products, I&#x27;d easily pay a few bucks a month for them.",
+      "text": "For quick sketches during sprint planning meetings or design sessions, I started using Witeboard.com a couple of years ago but have been experimenting with Excalidraw for the past two months. TL;DR: I still tend to use Witeboard.com for quick sketches, but if I plan on doing something more complicated and not time-sensitive I use Excalidraw. What I like about Witeboard.com: - fast to load and easy to get started - quick keys (t: typing, p: pencil) - pencil modifier keys: hold down l to switch from free drawing to drawing a line, or r to draw a rectangle Dislike about Witeboard.com: - It's like MS Paint, once the pixels are drawn you can't move them around (despite being vectors (I assume, infinitely zoomable)) What I like about Excalidraw: - Can move shapes around (fixes biggest gripe with Witeboard.com) - Sloppiness levels: Artist is what I use and is PERFECT for my needs, but nice to have options for other users - Also has quick keys (8: typing, 7: pencil) - Exports editable drawing as a file, not saved in cloud. So you can just import that file again and not rely on saving the URL. Dislike about Excalidraw: - Preventing me from switching to it: once a tool (ie. pencil) is used for a stroke, it reverts back to mouse cursor (I'd rather have it stay as pencil and hit 1 for it to switch to a cursor) - Majorly annoying: the open/save/color/stroke palette in top left is too similar to a square ratio, so it blocks a corner of the image If those two dislikes were fixed, I'd likely switch to it fulltime. For both products, I'd easily pay a few bucks a month for them.",
+      "deleted": false,
+      "dead": false,
+      "time": "2020-06-15 21:08:58+08",
+      "depth": 1,
+      "url": "https://news.ycombinator.com/item?id=23526901"
+    },
+    {
+      "id": 23526946,
+      "parent": 23526901,
+      "kids": [
+        23528756
+      ],
+      "author": "filipn",
+      "html": "<p><pre><code>  - Preventing me from switching to it: once a tool (ie. pencil) is used for a stroke, it reverts back to mouse cursor (I&#x27;d rather have it stay as pencil and hit 1 for it to switch to a cursor)\n</code></pre>\nThere is a little lock icon next to the drawing tools which enables you to lock a tool, so it won&#x27;t revert back.",
+      "text": "- Preventing me from switching to it: once a tool (ie. pencil) is used for a stroke, it reverts back to mouse cursor (I'd rather have it stay as pencil and hit 1 for it to switch to a cursor) There is a little lock icon next to the drawing tools which enables you to lock a tool, so it won't revert back.",
+      "deleted": false,
+      "dead": false,
+      "time": "2020-06-15 21:13:59+08",
+      "depth": 2,
+      "url": "https://news.ycombinator.com/item?id=23526946"
+    },
+    {
+      "id": 23526998,
+      "parent": 23525648,
+      "kids": [
+        23527981
+      ],
+      "author": "knbknb",
+      "html": "Anyone knows if there is someting similar available, but for uploading and editing Screenshots ?<p>I&#x27;d like to have features &quot;crop&quot;, &quot;pixelize&quot; and &quot;add sequential-number label&quot; available in a brwoser-based picture editor.",
+      "text": "Anyone knows if there is someting similar available, but for uploading and editing Screenshots ? I'd like to have features \"crop\", \"pixelize\" and \"add sequential-number label\" available in a brwoser-based picture editor.",
+      "deleted": false,
+      "dead": false,
+      "time": "2020-06-15 21:19:53+08",
+      "depth": 1,
+      "url": "https://news.ycombinator.com/item?id=23526998"
+    },
+    {
+      "id": 23527153,
+      "parent": 23525648,
+      "kids": [
+        23527645,
+        23528103,
+        23530797,
+        23527593
+      ],
+      "author": "lovasoa",
+      "html": "Excalidraw is pretty cool, but its main drawback is that is has no backend. The drawings cannot be persisted to the server, and you cannot collaborate with someone on a drawing unless you are both connected at the same time.<p>I maintain another opensource whiteboard web application that has a slightly different set of features, but allows persisting drawings to the server. It&#x27;s called WBO :<p>- <a href=\"https:&#x2F;&#x2F;wbo.ophir.dev&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;wbo.ophir.dev&#x2F;</a>",
+      "text": "Excalidraw is pretty cool, but its main drawback is that is has no backend. The drawings cannot be persisted to the server, and you cannot collaborate with someone on a drawing unless you are both connected at the same time. I maintain another opensource whiteboard web application that has a slightly different set of features, but allows persisting drawings to the server. It's called WBO : - https://wbo.ophir.dev/",
+      "deleted": false,
+      "dead": false,
+      "time": "2020-06-15 21:37:42+08",
+      "depth": 1,
+      "url": "https://news.ycombinator.com/item?id=23527153"
+    },
+    {
+      "id": 23527157,
+      "parent": 23526604,
+      "kids": [
+        23527416
+      ],
+      "author": "pc86",
+      "html": "Do people still use dribbble? If you can find a style there you like I&#x27;m willing to bet it would be more affordable than you&#x27;d think.<p>I&#x27;ve always been surprised by the affordability of one-off graphic requests like these.",
+      "text": "Do people still use dribbble? If you can find a style there you like I'm willing to bet it would be more affordable than you'd think. I've always been surprised by the affordability of one-off graphic requests like these.",
+      "deleted": false,
+      "dead": false,
+      "time": "2020-06-15 21:38:03+08",
+      "depth": 3,
+      "url": "https://news.ycombinator.com/item?id=23527157"
+    },
+    {
+      "id": 23527160,
+      "parent": 23525648,
+      "kids": [
+        23527962
+      ],
+      "author": "zwischenzug",
+      "html": "I found the default font has the problematic side-effect that when shared through a zoom&#x2F;google meet type platform, the &#x27;handwriting&#x27; becomes illegible. This has annoyed me a lot at $company, which uses it widely.",
+      "text": "I found the default font has the problematic side-effect that when shared through a zoom/google meet type platform, the 'handwriting' becomes illegible. This has annoyed me a lot at $company, which uses it widely.",
+      "deleted": false,
+      "dead": false,
+      "time": "2020-06-15 21:38:34+08",
+      "depth": 1,
+      "url": "https://news.ycombinator.com/item?id=23527160"
+    },
+    {
+      "id": 23527180,
+      "parent": 23526604,
+      "kids": [
+        23527397
+      ],
+      "author": "TheRealWatson",
+      "html": "Some of these tools do exactly that. I draw my gross arcs, lines, ovals, rectangles and it renders much nicer ones, that feels like someone with way better motor skills had drawn it. I know Freehand does that.",
+      "text": "Some of these tools do exactly that. I draw my gross arcs, lines, ovals, rectangles and it renders much nicer ones, that feels like someone with way better motor skills had drawn it. I know Freehand does that.",
+      "deleted": false,
+      "dead": false,
+      "time": "2020-06-15 21:40:47+08",
+      "depth": 3,
+      "url": "https://news.ycombinator.com/item?id=23527180"
+    },
+    {
+      "id": 23527266,
+      "parent": 23526596,
+      "kids": [],
+      "author": "jroseman93",
+      "html": "Nice, thanks for sharing.",
+      "text": "Nice, thanks for sharing.",
+      "deleted": false,
+      "dead": false,
+      "time": "2020-06-15 21:49:20+08",
+      "depth": 2,
+      "url": "https://news.ycombinator.com/item?id=23527266"
+    },
+    {
+      "id": 23527352,
+      "parent": 23525648,
+      "kids": [],
+      "author": "baristaGeek",
+      "html": "We use this when we need to design. It&#x27;s amazing.",
+      "text": "We use this when we need to design. It's amazing.",
+      "deleted": false,
+      "dead": false,
+      "time": "2020-06-15 21:58:37+08",
+      "depth": 1,
+      "url": "https://news.ycombinator.com/item?id=23527352"
+    },
+    {
+      "id": 23527397,
+      "parent": 23527180,
+      "kids": [],
+      "author": "ghaff",
+      "html": "I should probably look again. When I went through various tablet tools a few years back I didn&#x27;t see anything that really did it for me. But I should probably take another look.",
+      "text": "I should probably look again. When I went through various tablet tools a few years back I didn't see anything that really did it for me. But I should probably take another look.",
+      "deleted": false,
+      "dead": false,
+      "time": "2020-06-15 22:03:08+08",
+      "depth": 4,
+      "url": "https://news.ycombinator.com/item?id=23527397"
+    },
+    {
+      "id": 23527416,
+      "parent": 23527157,
+      "kids": [],
+      "author": "ghaff",
+      "html": "I&#x27;m not surprised. And I have a couple people at work who I could always ask for a favor for a given project. There&#x27;s just a certain amount of friction with bringing a person in; it&#x27;s not so much about the cost.",
+      "text": "I'm not surprised. And I have a couple people at work who I could always ask for a favor for a given project. There's just a certain amount of friction with bringing a person in; it's not so much about the cost.",
+      "deleted": false,
+      "dead": false,
+      "time": "2020-06-15 22:05:02+08",
+      "depth": 4,
+      "url": "https://news.ycombinator.com/item?id=23527416"
+    },
+    {
+      "id": 23527593,
+      "parent": 23527153,
+      "kids": [
+        23527648
+      ],
+      "author": "rco8786",
+      "html": "Does this support touch&#x2F;stylus drawing?",
+      "text": "Does this support touch/stylus drawing?",
+      "deleted": false,
+      "dead": false,
+      "time": "2020-06-15 22:19:20+08",
+      "depth": 2,
+      "url": "https://news.ycombinator.com/item?id=23527593"
+    },
+    {
+      "id": 23527645,
+      "parent": 23527153,
+      "kids": [],
+      "author": "MR4D",
+      "html": "Some people think of that as a feature.<p>I saw that you can save it (as a JSON file) or export to PNG,SVG or the Clipboard (was that what the icon was?).<p>So I prefer people let me use a tool without creating another online account.<p>Also, glad you have an option for people with a different view of this. And also for simultaneous collaboration, too.",
+      "text": "Some people think of that as a feature. I saw that you can save it (as a JSON file) or export to PNG,SVG or the Clipboard (was that what the icon was?). So I prefer people let me use a tool without creating another online account. Also, glad you have an option for people with a different view of this. And also for simultaneous collaboration, too.",
+      "deleted": false,
+      "dead": false,
+      "time": "2020-06-15 22:24:50+08",
+      "depth": 2,
+      "url": "https://news.ycombinator.com/item?id=23527645"
+    },
+    {
+      "id": 23527648,
+      "parent": 23527593,
+      "kids": [
+        23528581
+      ],
+      "author": "lovasoa",
+      "html": "Yes it does.",
+      "text": "Yes it does.",
+      "deleted": false,
+      "dead": false,
+      "time": "2020-06-15 22:24:56+08",
+      "depth": 3,
+      "url": "https://news.ycombinator.com/item?id=23527648"
+    },
+    {
+      "id": 23527688,
+      "parent": 23526534,
+      "kids": [],
+      "author": "dahart",
+      "html": "&gt; In general, don’t whiteboard sketches have a hand-drawn feel?<p>Whiteboard sketches on a physical whiteboard do, but in general, computer “whiteboard” sketches are a mixed bag that IMO land more often on the side of straight lines and perfect circles, especially if you look around at which computer whiteboard products are commercially successful.<p>&gt; Seems like the trick would be a tool to give diagramming tools a hand-draw whiteboard sketch feel, or take hand-drawn whiteboard sketches and give them a diagramming feel.<p>Here’s one example of the former:\n<a href=\"https:&#x2F;&#x2F;matplotlib.org&#x2F;xkcd&#x2F;examples&#x2F;showcase&#x2F;xkcd.html\" rel=\"nofollow\">https:&#x2F;&#x2F;matplotlib.org&#x2F;xkcd&#x2F;examples&#x2F;showcase&#x2F;xkcd.html</a><p>The latter, converting sketches to diagrams, would be neat and is an interesting &amp; difficult problem.<p>The thing that neither of these use-cases really cover is the need for a fast iteration &#x2F; ideation tool in the exact same role as a physical whiteboard. Once you’re concerned about the presentation &amp; look, the majority of time is spent working on the layout and the presentation because it takes longer to make it pretty than to just work out or communicate an idea without regard to beauty. Very small changes to where something goes or what it looks like can lead to a large and time-consuming ‘refactor’ of a diagram.",
+      "text": "> In general, don’t whiteboard sketches have a hand-drawn feel? Whiteboard sketches on a physical whiteboard do, but in general, computer “whiteboard” sketches are a mixed bag that IMO land more often on the side of straight lines and perfect circles, especially if you look around at which computer whiteboard products are commercially successful. > Seems like the trick would be a tool to give diagramming tools a hand-draw whiteboard sketch feel, or take hand-drawn whiteboard sketches and give them a diagramming feel. Here’s one example of the former: https://matplotlib.org/xkcd/examples/showcase/xkcd.html The latter, converting sketches to diagrams, would be neat and is an interesting & difficult problem. The thing that neither of these use-cases really cover is the need for a fast iteration / ideation tool in the exact same role as a physical whiteboard. Once you’re concerned about the presentation & look, the majority of time is spent working on the layout and the presentation because it takes longer to make it pretty than to just work out or communicate an idea without regard to beauty. Very small changes to where something goes or what it looks like can lead to a large and time-consuming ‘refactor’ of a diagram.",
+      "deleted": false,
+      "dead": false,
+      "time": "2020-06-15 22:28:39+08",
+      "depth": 2,
+      "url": "https://news.ycombinator.com/item?id=23527688"
+    },
+    {
+      "id": 23527736,
+      "parent": 23525648,
+      "kids": [],
+      "author": "monkeydust",
+      "html": "Got this hosted on my own server using DigitalOcean and CapRover (from another HN post) works great.",
+      "text": "Got this hosted on my own server using DigitalOcean and CapRover (from another HN post) works great.",
+      "deleted": false,
+      "dead": false,
+      "time": "2020-06-15 22:33:57+08",
+      "depth": 1,
+      "url": "https://news.ycombinator.com/item?id=23527736"
+    },
+    {
+      "id": 23527946,
+      "parent": 23525648,
+      "kids": [
+        23534585,
+        23527998
+      ],
+      "author": "aaronharnly",
+      "html": "Is there any API or method for pressure sensitive pens&#x2F;tablets to work on the web? Or any native apps that support pressure and work with online apps?<p>I love my Wacom and I love collaborative whiteboards, but  it feels like neither is at its full potential.",
+      "text": "Is there any API or method for pressure sensitive pens/tablets to work on the web? Or any native apps that support pressure and work with online apps? I love my Wacom and I love collaborative whiteboards, but it feels like neither is at its full potential.",
+      "deleted": false,
+      "dead": false,
+      "time": "2020-06-15 22:56:29+08",
+      "depth": 1,
+      "url": "https://news.ycombinator.com/item?id=23527946"
+    },
+    {
+      "id": 23527962,
+      "parent": 23527160,
+      "kids": [
+        23528744
+      ],
+      "author": "xixixao",
+      "html": "You should file an issue on the repo - folks working on it are super open to contributions.",
+      "text": "You should file an issue on the repo - folks working on it are super open to contributions.",
+      "deleted": false,
+      "dead": false,
+      "time": "2020-06-15 22:58:00+08",
+      "depth": 2,
+      "url": "https://news.ycombinator.com/item?id=23527962"
+    },
+    {
+      "id": 23527981,
+      "parent": 23526998,
+      "kids": [],
+      "author": "xixixao",
+      "html": "I imagine this could be added to excalidraw. I also had a use case for inserting images and drawing over them.",
+      "text": "I imagine this could be added to excalidraw. I also had a use case for inserting images and drawing over them.",
+      "deleted": false,
+      "dead": false,
+      "time": "2020-06-15 22:59:52+08",
+      "depth": 2,
+      "url": "https://news.ycombinator.com/item?id=23527981"
+    },
+    {
+      "id": 23527998,
+      "parent": 23527946,
+      "kids": [],
+      "author": "freedomben",
+      "html": "Hopefully a better answer than mine comes along, but until then I tried several different options with my wacom and Miro was the best (far from perfect tho).  I&#x27;m a wacom n00b and am still learning how to finely tune pressure sensitivity for myself, but for collaboration I liked Miro.  It&#x27;s free for small use and works well across mobile and web.<p>No affiliation with Miro, just liked the service.",
+      "text": "Hopefully a better answer than mine comes along, but until then I tried several different options with my wacom and Miro was the best (far from perfect tho). I'm a wacom n00b and am still learning how to finely tune pressure sensitivity for myself, but for collaboration I liked Miro. It's free for small use and works well across mobile and web. No affiliation with Miro, just liked the service.",
+      "deleted": false,
+      "dead": false,
+      "time": "2020-06-15 23:01:58+08",
+      "depth": 2,
+      "url": "https://news.ycombinator.com/item?id=23527998"
+    },
+    {
+      "id": 23528103,
+      "parent": 23527153,
+      "kids": [
+        23530962
+      ],
+      "author": "odux",
+      "html": "The public whiteboard is very interesting. It is a nice way to showcase collaborating capabilities. It would have been a great messy canvas except for that one user or bot determined to erase everything someone else draws :-)",
+      "text": "The public whiteboard is very interesting. It is a nice way to showcase collaborating capabilities. It would have been a great messy canvas except for that one user or bot determined to erase everything someone else draws :-)",
+      "deleted": false,
+      "dead": false,
+      "time": "2020-06-15 23:11:55+08",
+      "depth": 2,
+      "url": "https://news.ycombinator.com/item?id=23528103"
+    },
+    {
+      "id": 23528581,
+      "parent": 23527648,
+      "kids": [
+        23530535
+      ],
+      "author": "melvinroest",
+      "html": "When using the stylus, it doesn&#x27;t support pressure sensitivity (I just tried with my Wacom). I created doodledocs.com as a side project, which does support it (and almost doesn&#x27;t support anything else :P).<p>The code is open source and also purely front-end based. So the Excalidraw authors can see how it could be implemented. It&#x27;s basically Bresenham&#x27;s algorithm combined with the DOM API.<p>The code is at <a href=\"https:&#x2F;&#x2F;github.com&#x2F;melvinroest&#x2F;doodledocs&#x2F;tree&#x2F;master&#x2F;app&#x2F;components\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;melvinroest&#x2F;doodledocs&#x2F;tree&#x2F;master&#x2F;app&#x2F;co...</a>",
+      "text": "When using the stylus, it doesn't support pressure sensitivity (I just tried with my Wacom). I created doodledocs.com as a side project, which does support it (and almost doesn't support anything else :P). The code is open source and also purely front-end based. So the Excalidraw authors can see how it could be implemented. It's basically Bresenham's algorithm combined with the DOM API. The code is at https://github.com/melvinroest/doodledocs/tree/master/app/co...",
+      "deleted": false,
+      "dead": false,
+      "time": "2020-06-15 23:41:21+08",
+      "depth": 4,
+      "url": "https://news.ycombinator.com/item?id=23528581"
+    },
+    {
+      "id": 23528690,
+      "parent": 23525648,
+      "kids": [
+        23528710
+      ],
+      "author": "golem14",
+      "html": "Neat!<p>I wonder if there is a way to modify something like xfig to output in hand drawn &quot;look&quot;.<p>Collaborative editing is of course also very good and tools like xfig don&#x27;t have it.<p>I guess I&#x27;m wondering aloud if it makes sense to see &quot;hand drawn look&quot;, collaborative editing and cloud storage&#x2F;saas as orthogonal issues.",
+      "text": "Neat! I wonder if there is a way to modify something like xfig to output in hand drawn \"look\". Collaborative editing is of course also very good and tools like xfig don't have it. I guess I'm wondering aloud if it makes sense to see \"hand drawn look\", collaborative editing and cloud storage/saas as orthogonal issues.",
+      "deleted": false,
+      "dead": false,
+      "time": "2020-06-15 23:50:04+08",
+      "depth": 1,
+      "url": "https://news.ycombinator.com/item?id=23528690"
+    },
+    {
+      "id": 23528710,
+      "parent": 23528690,
+      "kids": [],
+      "author": "golem14",
+      "html": "Eg would be great to add &#x27;hand drawn look&#x27; to other tools like graphviz without having to hugely modify the underlying tool, e.g. graphviz.",
+      "text": "Eg would be great to add 'hand drawn look' to other tools like graphviz without having to hugely modify the underlying tool, e.g. graphviz.",
+      "deleted": false,
+      "dead": false,
+      "time": "2020-06-15 23:51:37+08",
+      "depth": 2,
+      "url": "https://news.ycombinator.com/item?id=23528710"
+    },
+    {
+      "id": 23528744,
+      "parent": 23527962,
+      "kids": [],
+      "author": "jilles",
+      "html": "Totally! I was annoyed by the default &#x27;jump back to selection&#x27; so I created a PR to lock that (with the little lock on the right). It took about 10 minutes after PR approval to merge to production. Really nice.",
+      "text": "Totally! I was annoyed by the default 'jump back to selection' so I created a PR to lock that (with the little lock on the right). It took about 10 minutes after PR approval to merge to production. Really nice.",
+      "deleted": false,
+      "dead": false,
+      "time": "2020-06-15 23:53:05+08",
+      "depth": 3,
+      "url": "https://news.ycombinator.com/item?id=23528744"
+    },
+    {
+      "id": 23528756,
+      "parent": 23526946,
+      "kids": [
+        23528954
+      ],
+      "author": "jilles",
+      "html": "Fun fact: I added this to Excalidraw for this exact reason! It was super annoying.",
+      "text": "Fun fact: I added this to Excalidraw for this exact reason! It was super annoying.",
+      "deleted": false,
+      "dead": false,
+      "time": "2020-06-15 23:54:33+08",
+      "depth": 3,
+      "url": "https://news.ycombinator.com/item?id=23528756"
+    },
+    {
+      "id": 23528954,
+      "parent": 23528756,
+      "kids": [],
+      "author": "jonpurdy",
+      "html": "Ah thanks, I’ll give this a try!",
+      "text": "Ah thanks, I’ll give this a try!",
+      "deleted": false,
+      "dead": false,
+      "time": "2020-06-16 00:10:26+08",
+      "depth": 4,
+      "url": "https://news.ycombinator.com/item?id=23528954"
+    },
+    {
+      "id": 23529157,
+      "parent": 23525648,
+      "kids": [],
+      "author": "njessop",
+      "html": "started using this 1 month ago - now is my go-to. \nonly things annoying (other than no-cloud backend as people note) is that the naming convention is a little funky (but once you get a file named it persists to img outputs as well).<p>Lowers the bar for diagrams. And keyboard shortcuts super handy too.",
+      "text": "started using this 1 month ago - now is my go-to. only things annoying (other than no-cloud backend as people note) is that the naming convention is a little funky (but once you get a file named it persists to img outputs as well). Lowers the bar for diagrams. And keyboard shortcuts super handy too.",
+      "deleted": false,
+      "dead": false,
+      "time": "2020-06-16 00:26:42+08",
+      "depth": 1,
+      "url": "https://news.ycombinator.com/item?id=23529157"
+    },
+    {
+      "id": 23529373,
+      "parent": 23525648,
+      "kids": [],
+      "author": "sandGorgon",
+      "html": "this is brilliant. thank you so much for creating this.<p>this also has end-to-end encryption built in. I think it should be the default and no hidden in a hard-to-find section.<p>I wish it would export in the Mermaid format - <a href=\"https:&#x2F;&#x2F;mermaid-js.github.io&#x2F;mermaid&#x2F;#&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;mermaid-js.github.io&#x2F;mermaid&#x2F;#&#x2F;</a>",
+      "text": "this is brilliant. thank you so much for creating this. this also has end-to-end encryption built in. I think it should be the default and no hidden in a hard-to-find section. I wish it would export in the Mermaid format - https://mermaid-js.github.io/mermaid/#/",
+      "deleted": false,
+      "dead": false,
+      "time": "2020-06-16 00:42:46+08",
+      "depth": 1,
+      "url": "https://news.ycombinator.com/item?id=23529373"
+    },
+    {
+      "id": 23529380,
+      "parent": 23525648,
+      "kids": [],
+      "author": "sbkg0002",
+      "html": "Does anyone have a Helm chart to run this in k8s?",
+      "text": "Does anyone have a Helm chart to run this in k8s?",
+      "deleted": false,
+      "dead": false,
+      "time": "2020-06-16 00:43:14+08",
+      "depth": 1,
+      "url": "https://news.ycombinator.com/item?id=23529380"
+    },
+    {
+      "id": 23529830,
+      "parent": 23525648,
+      "kids": [],
+      "author": "Axsuul",
+      "html": "Can anyone recommend a Sketch plugin that can achieve this same type of style?",
+      "text": "Can anyone recommend a Sketch plugin that can achieve this same type of style?",
+      "deleted": false,
+      "dead": false,
+      "time": "2020-06-16 01:08:37+08",
+      "depth": 1,
+      "url": "https://news.ycombinator.com/item?id=23529830"
+    },
+    {
+      "id": 23530400,
+      "parent": 23525648,
+      "kids": [],
+      "author": "tangoalpha",
+      "html": "Stumbled upon this tool when it was linked from a recent HN post (Six levels of interaction with a system). Have been using this ever since.",
+      "text": "Stumbled upon this tool when it was linked from a recent HN post (Six levels of interaction with a system). Have been using this ever since.",
+      "deleted": false,
+      "dead": false,
+      "time": "2020-06-16 01:42:41+08",
+      "depth": 1,
+      "url": "https://news.ycombinator.com/item?id=23530400"
+    },
+    {
+      "id": 23530535,
+      "parent": 23528581,
+      "kids": [
+        23536323
+      ],
+      "author": "asadlionpk",
+      "html": "The relevant part: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;melvinroest&#x2F;doodledocs&#x2F;blob&#x2F;master&#x2F;app&#x2F;components&#x2F;draw-engine.js#L156\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;melvinroest&#x2F;doodledocs&#x2F;blob&#x2F;master&#x2F;app&#x2F;co...</a>",
+      "text": "The relevant part: https://github.com/melvinroest/doodledocs/blob/master/app/co...",
+      "deleted": false,
+      "dead": false,
+      "time": "2020-06-16 01:51:59+08",
+      "depth": 5,
+      "url": "https://news.ycombinator.com/item?id=23530535"
+    },
+    {
+      "id": 23530797,
+      "parent": 23527153,
+      "kids": [],
+      "author": "vmind",
+      "html": "Excalidraw can store the files, although it&#x27;s a little hidden: the link option in export gives a link that downloads an encrypted JSON from their server.",
+      "text": "Excalidraw can store the files, although it's a little hidden: the link option in export gives a link that downloads an encrypted JSON from their server.",
+      "deleted": false,
+      "dead": false,
+      "time": "2020-06-16 02:06:55+08",
+      "depth": 2,
+      "url": "https://news.ycombinator.com/item?id=23530797"
+    },
+    {
+      "id": 23530945,
+      "parent": 23525648,
+      "kids": [
+        23535591
+      ],
+      "author": "airstrike",
+      "html": "Make an iPad version and I&#x27;ll pay $4.99 for it",
+      "text": "Make an iPad version and I'll pay $4.99 for it",
+      "deleted": false,
+      "dead": false,
+      "time": "2020-06-16 02:17:49+08",
+      "depth": 1,
+      "url": "https://news.ycombinator.com/item?id=23530945"
+    },
+    {
+      "id": 23530962,
+      "parent": 23528103,
+      "kids": [],
+      "author": "airstrike",
+      "html": "A few of us managed to collaborate a bit... Not really going to change the world but it was fun while it lasted <a href=\"https:&#x2F;&#x2F;i.stack.imgur.com&#x2F;rV8gQ.png\" rel=\"nofollow\">https:&#x2F;&#x2F;i.stack.imgur.com&#x2F;rV8gQ.png</a>",
+      "text": "A few of us managed to collaborate a bit... Not really going to change the world but it was fun while it lasted https://i.stack.imgur.com/rV8gQ.png",
+      "deleted": false,
+      "dead": false,
+      "time": "2020-06-16 02:19:00+08",
+      "depth": 3,
+      "url": "https://news.ycombinator.com/item?id=23530962"
+    },
+    {
+      "id": 23531110,
+      "parent": 23525648,
+      "kids": [],
+      "author": "",
+      "html": "",
+      "text": "",
+      "deleted": true,
+      "dead": false,
+      "time": "2020-06-16 02:28:39+08",
+      "depth": 1,
+      "url": "https://news.ycombinator.com/item?id=23531110"
+    },
+    {
+      "id": 23531276,
+      "parent": 23525648,
+      "kids": [],
+      "author": "dmix",
+      "html": "This is neat.<p>One bit of feedback: I found the default and even &quot;extra bold&quot; stroke size way to small. White boards have that imperfect broad strokes feel to them, having tiny lines, especially as the default just doesn&#x27;t connect well with it IMO.<p>Otherwise the interface is very easy to use, I like the draggable and editable objects approach",
+      "text": "This is neat. One bit of feedback: I found the default and even \"extra bold\" stroke size way to small. White boards have that imperfect broad strokes feel to them, having tiny lines, especially as the default just doesn't connect well with it IMO. Otherwise the interface is very easy to use, I like the draggable and editable objects approach",
+      "deleted": false,
+      "dead": false,
+      "time": "2020-06-16 02:42:09+08",
+      "depth": 1,
+      "url": "https://news.ycombinator.com/item?id=23531276"
+    },
+    {
+      "id": 23531416,
+      "parent": 23525648,
+      "kids": [
+        23532834
+      ],
+      "author": "ohsonice",
+      "html": "Cool! I found it a little unintuitive that after each stroke, it reset to the pointer tool. I would&#x27;ve expected to be able to draw more lines without pressing &#x27;X&#x27; each time.<p>Also, as a mathematician, I would love some Unicode support for greek letters and super&#x2F;sub-scripts. Something similar to <a href=\"https:&#x2F;&#x2F;docs.julialang.org&#x2F;en&#x2F;v1&#x2F;manual&#x2F;unicode-input&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;docs.julialang.org&#x2F;en&#x2F;v1&#x2F;manual&#x2F;unicode-input&#x2F;</a>. I tried to just draw the text I wanted but the first point I brought up made this more difficult.<p>ETA: If you hold &#x27;X&#x27; or &#x27;7&#x27; then it remains in the tool you chose. This makes sense.",
+      "text": "Cool! I found it a little unintuitive that after each stroke, it reset to the pointer tool. I would've expected to be able to draw more lines without pressing 'X' each time. Also, as a mathematician, I would love some Unicode support for greek letters and super/sub-scripts. Something similar to https://docs.julialang.org/en/v1/manual/unicode-input/ . I tried to just draw the text I wanted but the first point I brought up made this more difficult. ETA: If you hold 'X' or '7' then it remains in the tool you chose. This makes sense.",
+      "deleted": false,
+      "dead": false,
+      "time": "2020-06-16 02:53:23+08",
+      "depth": 1,
+      "url": "https://news.ycombinator.com/item?id=23531416"
+    },
+    {
+      "id": 23531600,
+      "parent": 23525648,
+      "kids": [],
+      "author": "guerby",
+      "html": "A few weeks ago excalidraw was using google for storage, see:<p><a href=\"https:&#x2F;&#x2F;github.com&#x2F;excalidraw&#x2F;excalidraw-json&#x2F;issues&#x2F;76\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;excalidraw&#x2F;excalidraw-json&#x2F;issues&#x2F;76</a>\n&quot;I also wonder, why is this using google cloud ? Could this be used without google cloud (and without sending data -- even if encrypted) to them ?&quot;<p>I don&#x27;t know if there is now a fully self-hosted version of excalidraw.",
+      "text": "A few weeks ago excalidraw was using google for storage, see: https://github.com/excalidraw/excalidraw-json/issues/76 \"I also wonder, why is this using google cloud ? Could this be used without google cloud (and without sending data -- even if encrypted) to them ?\" I don't know if there is now a fully self-hosted version of excalidraw.",
+      "deleted": false,
+      "dead": false,
+      "time": "2020-06-16 03:06:36+08",
+      "depth": 1,
+      "url": "https://news.ycombinator.com/item?id=23531600"
+    },
+    {
+      "id": 23531656,
+      "parent": 23525648,
+      "kids": [],
+      "author": "guerby",
+      "html": "One missing feature: import an image to ease workflow with other tools.<p><a href=\"https:&#x2F;&#x2F;github.com&#x2F;excalidraw&#x2F;excalidraw&#x2F;issues&#x2F;19\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;excalidraw&#x2F;excalidraw&#x2F;issues&#x2F;19</a>",
+      "text": "One missing feature: import an image to ease workflow with other tools. https://github.com/excalidraw/excalidraw/issues/19",
+      "deleted": false,
+      "dead": false,
+      "time": "2020-06-16 03:09:54+08",
+      "depth": 1,
+      "url": "https://news.ycombinator.com/item?id=23531656"
+    },
+    {
+      "id": 23531826,
+      "parent": 23525648,
+      "kids": [
+        23531881,
+        23532813
+      ],
+      "author": "KennyCason",
+      "html": "I really love this! My only complaint is having the brush reset to pointer after each stroke.",
+      "text": "I really love this! My only complaint is having the brush reset to pointer after each stroke.",
+      "deleted": false,
+      "dead": false,
+      "time": "2020-06-16 03:22:56+08",
+      "depth": 1,
+      "url": "https://news.ycombinator.com/item?id=23531826"
+    },
+    {
+      "id": 23531881,
+      "parent": 23531826,
+      "kids": [],
+      "author": "KennyCason",
+      "html": "I also noticed that when I place text in the box, as I type the text expands out to the left and out of the box due to centering. My expectation was that the text would start from where my cursor is, and go to the right. (like in powerpoint or slides)",
+      "text": "I also noticed that when I place text in the box, as I type the text expands out to the left and out of the box due to centering. My expectation was that the text would start from where my cursor is, and go to the right. (like in powerpoint or slides)",
+      "deleted": false,
+      "dead": false,
+      "time": "2020-06-16 03:28:07+08",
+      "depth": 2,
+      "url": "https://news.ycombinator.com/item?id=23531881"
+    },
+    {
+      "id": 23531884,
+      "parent": 23525648,
+      "kids": [],
+      "author": "rvivek",
+      "html": "Love excalidraw! This might seem like a plug but someone asked for a collaborative embed. We actually integrated theirs in our pair programming solution for system design interviews: <a href=\"https:&#x2F;&#x2F;www.hackerrank.com&#x2F;products&#x2F;codepair\" rel=\"nofollow\">https:&#x2F;&#x2F;www.hackerrank.com&#x2F;products&#x2F;codepair</a>",
+      "text": "Love excalidraw! This might seem like a plug but someone asked for a collaborative embed. We actually integrated theirs in our pair programming solution for system design interviews: https://www.hackerrank.com/products/codepair",
+      "deleted": false,
+      "dead": false,
+      "time": "2020-06-16 03:28:11+08",
+      "depth": 1,
+      "url": "https://news.ycombinator.com/item?id=23531884"
+    },
+    {
+      "id": 23532813,
+      "parent": 23531826,
+      "kids": [],
+      "author": "peterhunt",
+      "html": "there&#x27;s a lock icon that changes the behavior to what you want :)",
+      "text": "there's a lock icon that changes the behavior to what you want :)",
+      "deleted": false,
+      "dead": false,
+      "time": "2020-06-16 04:51:06+08",
+      "depth": 2,
+      "url": "https://news.ycombinator.com/item?id=23532813"
+    },
+    {
+      "id": 23532834,
+      "parent": 23531416,
+      "kids": [],
+      "author": "peterhunt",
+      "html": "there&#x27;s also a lock icon that keeps the tool selected which i think is the behavior you want",
+      "text": "there's also a lock icon that keeps the tool selected which i think is the behavior you want",
+      "deleted": false,
+      "dead": false,
+      "time": "2020-06-16 04:52:53+08",
+      "depth": 2,
+      "url": "https://news.ycombinator.com/item?id=23532834"
+    },
+    {
+      "id": 23534585,
+      "parent": 23527946,
+      "kids": [],
+      "author": "mkl",
+      "html": "PointerEvents: <a href=\"https:&#x2F;&#x2F;developer.mozilla.org&#x2F;en-US&#x2F;docs&#x2F;Web&#x2F;API&#x2F;Pointer_events\" rel=\"nofollow\">https:&#x2F;&#x2F;developer.mozilla.org&#x2F;en-US&#x2F;docs&#x2F;Web&#x2F;API&#x2F;Pointer_eve...</a><p>They are pretty easy to use, but most online whiteboards don&#x27;t bother.  Perhaps the developers don&#x27;t have suitable hardware?<p>The only pressure sensitive one I&#x27;ve seen is <a href=\"https:&#x2F;&#x2F;github.com&#x2F;melvinroest&#x2F;doodledocs\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;melvinroest&#x2F;doodledocs</a>, which is ... not very polished yet.",
+      "text": "PointerEvents: https://developer.mozilla.org/en-US/docs/Web/API/Pointer_eve... They are pretty easy to use, but most online whiteboards don't bother. Perhaps the developers don't have suitable hardware? The only pressure sensitive one I've seen is https://github.com/melvinroest/doodledocs , which is ... not very polished yet.",
+      "deleted": false,
+      "dead": false,
+      "time": "2020-06-16 08:15:40+08",
+      "depth": 2,
+      "url": "https://news.ycombinator.com/item?id=23534585"
+    },
+    {
+      "id": 23535591,
+      "parent": 23530945,
+      "kids": [],
+      "author": "vjeux",
+      "html": "It works on ipad. Feel free to donate $5 :)",
+      "text": "It works on ipad. Feel free to donate $5 :)",
+      "deleted": false,
+      "dead": false,
+      "time": "2020-06-16 11:11:31+08",
+      "depth": 2,
+      "url": "https://news.ycombinator.com/item?id=23535591"
+    },
+    {
+      "id": 23536323,
+      "parent": 23530535,
+      "kids": [],
+      "author": "melvinroest",
+      "html": "Yup, that&#x27;s the Bresenham part. Somewhere else, I expose this to actually drawing it with a pencil.<p>Thanks for pointing it out, I was overcomplicating it a bit in my mind (I wanted to point out more things) and therefore I didn&#x27;t point it out.",
+      "text": "Yup, that's the Bresenham part. Somewhere else, I expose this to actually drawing it with a pencil. Thanks for pointing it out, I was overcomplicating it a bit in my mind (I wanted to point out more things) and therefore I didn't point it out.",
+      "deleted": false,
+      "dead": false,
+      "time": "2020-06-16 13:59:41+08",
+      "depth": 6,
+      "url": "https://news.ycombinator.com/item?id=23536323"
+    }
+  ]
+}

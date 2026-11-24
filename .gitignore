@@ -4,3 +4,9 @@ dist/
 .env.*
 *.tsbuildinfo
 .DS_Store
+.vercel
+.env*
+/dist-combined/
+/hackernews/*
+!/hackernews/maintenance/
+/hackernews/maintenance/archive-batches/

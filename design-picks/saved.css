@@ -1,0 +1,47 @@
+.saved-page{min-height:calc(100vh - var(--header-height) - 88px);background:var(--pale)}
+.saved-page .library-area{border-top:0;border-bottom:0;min-height:inherit}
+
+
+.saved-page .section-head{margin-bottom:32px}
+.saved-page .search{width:440px}
+.saved-page .empty{padding:72px 24px 88px}
+.saved-page .empty>span{display:block;font-size:40px;color:var(--purple);line-height:1.3;margin-bottom:24px}
+.saved-page .empty h2{font-size:24px;margin-bottom:12px}
+.saved-page .empty p{font-size:15px;line-height:1.9;margin-bottom:24px}
+.saved-page .empty .outline{min-width:120px}
+
+.collection-header{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:24px;align-items:center}.collection-header h1{font:700 22px/1.5 var(--font-body);letter-spacing:-.3px;margin:0}.collection-back{justify-self:start;display:inline-flex;align-items:center;min-height:44px}.saved-page .section-head{justify-content:flex-end}.saved-page .library-area{padding-top:32px}
+
+.saved-page {min-height:max(550px,calc(100vh - var(--header-height) - 94px))}
+.saved-page .toolbar {justify-content:flex-start}
+.saved-page .empty {padding:128px 24px 88px}
+.saved-page .empty h2 {margin:0 0 24px;font-size:24px;font-weight:400}
+.saved-page .empty .primary {font-size:18px}
+
+.saved-page,.saved-page .library-area { min-height:550px }
+.saved-page #saved-toolbar:not([hidden]) { display:flex;justify-content:space-between }
+.saved-controls { display:flex;align-items:center;gap:24px;min-width:0 }
+.saved-page .library-count { flex:none;white-space:nowrap;color:var(--body) }
+.saved-page .chip.active[data-category="全部"]:not(:hover) { background:white;color:var(--body);border-color:var(--rule);font-weight:400 }
+.saved-page .empty { padding-top:128px }
+.saved-page .empty .primary { width:180px }
+@media (max-width:690px) {
+  .saved-page #saved-toolbar { flex-wrap:nowrap;gap:12px }
+  .saved-controls { gap:8px;flex:1 }
+  .saved-page .search { width:min(440px,100%);min-width:0;flex:1 }
+}
+@media (max-width:767px) {
+  .collection-header { height:82px;gap:8px }
+  .saved-page .empty { padding-top:102px }
+  .saved-page .search { padding-inline:10px }
+}
+
+/* Saved collection default, open sort and empty artboards. */
+.saved-page .search { height:46px;padding-block:0 }
+.saved-page .search input { padding-inline:2px }
+.saved-page .collection-sort summary { padding-inline:12px 4px;gap:5px }
+.saved-page .empty .primary { height:52px;padding-block:0 }
+@media (min-width:1200px) {
+  .saved-page #grid .text-type { min-height:27px }
+  .saved-page #grid .text-card-summary { line-height:26.75px }
+}

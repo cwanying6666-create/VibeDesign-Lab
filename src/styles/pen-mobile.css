@@ -1,0 +1,93 @@
+/* Compact navigation also covers tablets where the desktop links overlap. */
+@media (max-width: 1023px) {
+  :root { --pen-header-height: 116px; }
+  .pen-header { height: 116px; min-height: 116px; padding: 10px 20px 54px; }
+  .pen-header .pen-brand { font-size: 20px; }
+  .pen-header .pen-brand img { width: 34px; height: 34px; }
+  .pen-header nav { left: 16px; right: 16px; bottom: 0; height: 48px; transform: none; gap: 4px; justify-content: space-between; font-size: 14px; }
+  .pen-header nav a { display: flex; flex: 1; align-items: center; justify-content: center; min-width: 0; min-height: 44px; }
+  .pen-header nav a::after { bottom: 6px; }
+}
+
+/* Dialogs and clipboard feedback must fit the visual viewport on touch devices. */
+@media (max-width: 767px) {
+  .article-preview { height: 100dvh; overflow-x: hidden; overscroll-behavior: contain; }
+  .article-preview .article-preview-layout { width: calc(100% - 32px); min-height: 100%; display: flex; flex-direction: column; justify-content: flex-start; gap: 24px; padding: max(24px, env(safe-area-inset-top)) 0 max(24px, env(safe-area-inset-bottom)); }
+  .article-preview-product { gap: 16px; }
+  .article-preview-product img { width: 140px; }
+  .article-preview-window { min-height: 0; flex-shrink: 0; }
+  .article-preview-copy { padding: 24px 20px; }
+  .article-preview-copy h2 { font-size: 24px; }
+  .article-preview-excerpt { font-size: 16px; }
+  .article-preview-read { min-height: 44px; font-size: 16px; }
+  .preview-close::before { inset: -17px; }
+  .category-preview-tabs { flex-direction: row; gap: 6px; width: 100%; transform: none; }
+  .category-preview-tabs button { flex: 1; min-width: 0; display: flex; align-items: center; justify-content: center; gap: 4px; height: auto; min-height: 88px; padding: 10px 4px 40px; }
+  .category-preview-tabs strong { position: static; font-size: 14px; white-space: normal; }
+  .category-preview-tabs button > span:first-child { position: static; font-size: 11px; }
+  .category-tab-avatar { left: calc(50% - 22px); right: auto; top: auto; bottom: -4px; width: 44px; height: 44px; }
+  .category-preview-copy { padding: 24px 18px; }
+  .category-preview-rows { height: min(360px, 50svh); }
+  .category-preview-rows > a { font-size: 17px; line-height: 1.6; min-height: 52px; padding: 0 0 16px 32px; }
+  .category-article-circle { width: 20px; height: 20px; top: 4px; }
+  .wechat-feedback { width: calc(100vw - 32px); max-width: 430px; height: 136px; }
+  .wechat-feedback-pill { inset: 18px 0 0; border-radius: 28px; }
+  .wechat-feedback-avatar { left: 8px; width: 100px; height: 100px; }
+  .wechat-feedback-copy { left: 112px; right: 14px; top: 38px; }
+  .wechat-feedback-account { font-size: clamp(17px, 4.7vw, 22px); line-height: 1.4; overflow-wrap: anywhere; }
+  .wechat-feedback-description { font-size: 13px; line-height: 1.6; white-space: normal; margin-top: 6px; }
+  .shelf-camera-controls button { min-height: 44px; }
+  .shelf-categories button { min-height: 44px; }
+  .shelf-categories { display: flex; justify-content: center; gap: 6px; padding: 12px 8px; background: #fff4e1; }
+  .shelf-categories button { flex: 1; min-width: 0; padding: 8px 4px; font-size: 13px; border: 1px solid #dbc3ed; border-radius: 20px; background: #fff9f5; color: #79509e; }
+}
+
+@media (min-width: 768px) and (max-width: 1023px) {
+  .pen-positioning { top: 170px; }
+  .pen-hero-title { top: 230px; }
+  .pen-hero-person { top: 290px; }
+  .pen-hero-stage { height: 790px; }
+}
+
+@media (max-width: 767px) {
+  :root { --pen-gutter: clamp(20px, 5.6vw, 32px); }
+  html { -webkit-text-size-adjust: 100%; }
+  .pen-positioning { top: 170px; gap: 3px; font-size: clamp(12px, 3.7vw, 18px); }
+  .pen-hero-title { top: 225px; gap: 6px; }
+  .pen-title-prefix { margin-top: 6px; font-size: clamp(29px, 9vw, 46px); padding: 3px 7px; }
+  .pen-title-name { font-size: clamp(34px, 10.7vw, 54px); padding: 4px 7px; }
+  .pen-hero-person { top: 270px; }
+  .pen-hero-stage { height: 680px; }
+  .pen-announcement-item { font-size: 17px; }
+  .pen-mobile-sections > section { scroll-margin-top: calc(var(--pen-header-height) + 12px); }
+  .article-archive-description { font-size: 15px; }
+  .article-archive-filters button { min-height: 44px; padding: 10px; font-size: 13px; }
+  .article-archive .article-archive-rows { height: auto; overflow: visible; }
+  .archive-row-copy strong { font-size: 16px; }
+  .archive-row-copy > span { font-size: 12px; }
+  .article-archive-footer { flex-wrap: wrap; font-size: 12px; }
+  .pen-course .pen-course-copy h2 { font-size: clamp(28px, 8vw, 38px); }
+  .pen-course .pen-course-copy h2 .pen-highlight { font-size: inherit; }
+  .pen-course .pen-workflow { display: none; }
+  /* Read the paper at native text size; keep the machine below it on phones. */
+  .course-printer { display: flex; flex-direction: column; }
+  .course-printer-frame { order: 1; height: auto !important; aspect-ratio: 1536 / 1024; margin-top: 16px; }
+  .course-printer-scene { position: relative; left: auto; width: 100%; height: 100%; transform: none !important; }
+  .course-paper-window, .course-keys, .course-striker { display: none; }
+  .course-machine { position: relative; top: auto; width: 100%; }
+  .course-readable-summary.sr-only { position: relative; width: auto; height: auto; padding: 24px 20px; margin: 0; overflow: visible; clip-path: none; white-space: normal; border: 1px solid #e5dfd3; border-radius: 12px; background: #fffcf4; color: #383144; font-size: 16px; line-height: 1.75; }
+  .course-readable-summary h3 { font-size: 21px; font-weight: 700; }
+  .course-readable-summary section { margin-top: 20px; }
+  .course-readable-summary h4 { margin: 0 0 8px; font-weight: 600; }
+  .course-readable-summary section p + p { margin-top: 4px; }
+  .course-readable-stats { display: flex; flex-wrap: wrap; gap: 8px 16px; border-top: 1px solid #e5dfd3; margin-top: 20px; padding-top: 16px; font-size: 14px; color: var(--pen-purple); }
+}
+
+@media (max-width: 767px) {
+  .article-preview .category-preview-layout { min-width: 0; }
+  .category-preview-tabs { flex-shrink: 0; }
+  .category-preview-copy, .article-preview-window { min-width: 0; }
+  .category-preview-rows > a, .article-preview-copy { overflow-wrap: anywhere; }
+  .course-readable-stats { gap: 8px 12px; }
+  .course-readable-stats p { flex: 1 1 80px; }
+}
