@@ -9,6 +9,7 @@ import { PointerFluid } from './PointerFluid';
 import { AnnouncementStrip } from './AnnouncementStrip';
 import { HeroSocialLinks } from './HeroSocialLinks';
 import { CourseTypewriter } from './CourseTypewriter';
+import { useCopyWechat } from './WechatFeedback';
 import { ExperienceJourney } from './ExperienceJourney';
 import { SectionStack } from './SectionStack';
 import './ImmersiveHeader.css';
@@ -157,6 +158,12 @@ function ArticlesSection() {
     {selectedCategory !== null && <CategoryPreview initialCategory={selectedCategory} onClose={closeArticle} />}
   </div></section>;
 }
+function CourseJoinButton() {
+  const copyWechat = useCopyWechat();
+  return <button type="button" className="pen-button" onClick={() => void copyWechat()}>
+    ¥149 加入课程
+  </button>;
+}
 function CourseSection() {
   const sectionRef = useRef<HTMLElement>(null);
   useLayoutEffect(() => {
@@ -180,7 +187,7 @@ function CourseSection() {
   return <section ref={sectionRef} id="courses" className="pen-course" data-reveal-group aria-labelledby="course-title"><div className="pen-stage pen-course-stage">
     <Eyebrow reveal className="pen-course-eyebrow">03 / THE PLAYBOOK</Eyebrow>
     <span className="pen-workflow" aria-hidden="true">WORKFLOW</span>
-    <div className="pen-course-copy"><h2 data-reveal-item id="course-title">AI 设计工作流<span className="pen-highlight">必修课</span></h2><p data-reveal-item>{course.summary}</p><a className="pen-button" href="https://www.xiaohongshu.com/user/profile/596068fd50c4b466a9456f96" target="_blank" rel="noopener noreferrer">查看课程<Arrow /></a></div>
+    <div className="pen-course-copy"><h2 data-reveal-item id="course-title">AI 设计工作流<span className="pen-highlight">必修课</span></h2><p data-reveal-item>{course.summary}</p><CourseJoinButton /></div>
     <CourseTypewriter />
   </div></section>;
 }

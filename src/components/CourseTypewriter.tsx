@@ -169,6 +169,7 @@ export function CourseTypewriter({ showFullRequest = 0 }: { showFullRequest?: nu
               {section.outcome && <p className="course-paper-outcome" data-print-line><PrintedText text={section.outcome} /></p>}
             </section>)}
             <div className="course-paper-stats">{coursePrintout.statistics.map(stat => <p data-print-line key={stat}><PrintedText text={stat} /></p>)}</div>
+            <img className="course-paper-qr" src="/assets/wechat-toast/course-wechat-qr.png" alt="" width={144} height={140} />
           </article>
         </div>
         <div className="course-machine" ref={machine}>
