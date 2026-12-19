@@ -187,7 +187,7 @@ function CourseSection() {
   return <section ref={sectionRef} id="courses" className="pen-course" data-reveal-group aria-labelledby="course-title"><div className="pen-stage pen-course-stage">
     <Eyebrow reveal className="pen-course-eyebrow">03 / THE PLAYBOOK</Eyebrow>
     <span className="pen-workflow" aria-hidden="true">WORKFLOW</span>
-    <div className="pen-course-copy"><h2 data-reveal-item id="course-title">AI 设计工作流<span className="pen-highlight">必修课</span></h2><p data-reveal-item>{course.summary}</p><CourseJoinButton /></div>
+    <div className="pen-course-copy"><h2 data-reveal-item id="course-title">AI 设计工作流<span className="pen-highlight">必修课</span></h2><p data-reveal-item>{course.summary}</p><div className="pen-course-actions"><CourseJoinButton /><a className="pen-button pen-button-secondary" href="https://card.vibedesignlab.xyz">制作电子贺卡</a></div></div>
     <CourseTypewriter />
   </div></section>;
 }

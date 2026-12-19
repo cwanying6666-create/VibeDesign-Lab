@@ -9,7 +9,8 @@
 .pen-course .pen-course-copy h2 { font-size: clamp(28px, 4.1cqw, 60px); gap: 12px; }
 .pen-course .pen-course-copy h2 .pen-highlight { font-size: clamp(27px, 3.85cqw, 56px); }
 .pen-course .pen-course-copy p { margin-top: 28px; font-size: clamp(14px, 1.45cqw, 21px); width: 100%; max-width: 480px; white-space: normal; overflow-wrap: break-word; }
-.pen-course .pen-course-copy .pen-button { margin-top: 28px; min-height: 44px; font-size: clamp(15px, 1.5cqw, 22px); }
+.pen-course .pen-course-actions { margin-top: 28px; }
+.pen-course .pen-course-copy .pen-button { min-height: 44px; font-size: clamp(15px, 1.5cqw, 22px); }
 .pen-course-note { display: block; margin-top: 20px; font: 500 clamp(12px, 1.1cqw, 16px)/1.5 var(--pen-font-latin); color: var(--pen-purple); }
 .pen-course .pen-workflow { top: 5%; left: 44%; font-size: 7.8cqw; pointer-events: none; }
 .course-printer { position: absolute; top: calc(4% + 56px); right: calc(5% + 24px); width: 46%; height: 92%; margin: 0; isolation: isolate; scroll-margin-top: calc(var(--pen-header-height) + 24px); }

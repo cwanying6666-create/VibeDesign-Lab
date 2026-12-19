@@ -2,11 +2,13 @@
 .pen-eyebrow { font: var(--pen-weight-semibold) var(--pen-text-eyebrow)/1.2 var(--pen-font-latin); color: var(--pen-purple); letter-spacing: var(--pen-tracking-eyebrow); }
 .pen-highlight { display: inline-block; padding: 5px 12px; color: var(--pen-white); background: var(--pen-blue); transform: rotate(-1deg); }
 .pen-button { display: inline-flex; gap: var(--pen-space-lg); align-items: center; justify-content: center; min-height: var(--pen-button-height); padding: 10px var(--pen-button-padding); border: var(--pen-hairline) solid var(--pen-blue); border-radius: var(--pen-radius-pill); color: var(--pen-white); background: var(--pen-blue); font-size: var(--pen-text-button); font-weight: var(--pen-weight-semibold); line-height: var(--pen-line-default); white-space: nowrap; }
+.pen-button-secondary { border-color: var(--pen-purple-border); color: var(--pen-purple); background: var(--pen-white); transition: background-color 160ms ease, color 160ms ease, border-color 160ms ease; }
 .pen-arrow { width: var(--pen-arrow-size); height: var(--pen-arrow-size); flex: 0 0 auto; object-fit: contain; }
 .pen-button .pen-arrow { filter: brightness(0) invert(1); }
 button:disabled { cursor: not-allowed; opacity: 1; }
 .pen-button:disabled { color: var(--pen-white); -webkit-text-fill-color: var(--pen-white); }
 .pen-button:hover:not(:disabled) { text-decoration: underline; text-underline-offset: 5px; }
+.pen-button-secondary:hover:not(:disabled) { background: var(--pen-sticker-bg); border-color: var(--pen-purple); color: var(--pen-purple); text-decoration: none; }
 .pen-button:active:not(:disabled), .pen-knowledge-link:active { transform: translateY(1px); }
 .pen-skip-link { position: fixed; top: -100px; left: var(--pen-space-md); z-index: 60; padding: var(--pen-space-md); background: var(--pen-white); color: var(--pen-blue); border: var(--pen-hairline) solid var(--pen-blue); }
 .pen-skip-link:focus { top: var(--pen-space-md); }
@@ -76,7 +78,8 @@ html { scroll-padding-top: calc(var(--pen-header-height) + 12px); }
 .pen-course-copy h2 { display: flex; flex-direction: column; align-items: flex-start; gap: 16px; font-size: var(--pen-text-course); font-weight: var(--pen-weight-bold); line-height: var(--pen-line-heading); }
 .pen-course-copy h2 .pen-highlight { padding: 4px 14px; font-size: var(--pen-text-course-accent); transform: rotate(1deg); }
 .pen-course-copy p { margin-top: 41px; color: var(--pen-body); font-size: var(--pen-text-body); line-height: var(--pen-line-body); }
-.pen-course-copy .pen-button { margin-top: 36px; }
+.pen-course-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; margin-top: 36px; }
+.pen-course-actions .pen-button { margin-top: 0; }
 
 /* A quieter hero hierarchy: compact navigation and supporting type around the portrait. */
 @media (min-width: 768px) {
@@ -106,7 +109,7 @@ html { scroll-padding-top: calc(var(--pen-header-height) + 12px); }
   .pen-header { height: auto; min-height: 104px; padding: 16px 20px 48px; }.pen-brand img { width: 34px; height: 34px; }.pen-header nav { left: 24px; right: 24px; transform: none; bottom: 14px; justify-content: space-between; gap: 12px; font-size: 15px; }
   .pen-hero-stage { height: 650px; }.pen-positioning { top: 157px; gap: 4px; }.pen-positioning span { padding: 3px 6px; }.pen-hero-title { top: 212px; left: 50%; transform: translateX(-50%); gap: 8px; }.pen-title-prefix { padding: 3px 9px; }.pen-title-name { padding: 4px 9px; }.pen-hero-person { width: 330px; height: 396px; top: 270px; left: calc(50% - 165px); }.pen-ai-sticker { left: 8%; top: 331px; width: 64px; height: 42px; font-size: 24px; }.pen-ai-sticker i { width: 7px; height: 7px; }.pen-vibe-sticker { right: 5%; top: 391px; font-size: 13px; padding: 7px 10px; }.pen-announcement { height: 52px; }.pen-announcement-track { padding-left: 16px; }.pen-announcement-item img { width: 36px; height: 36px; }
   .pen-articles-stage { height: auto; padding: 44px var(--pen-gutter) 64px; }
-  .pen-course-stage { height: auto; padding: 44px var(--pen-gutter) 48px; display: flex; flex-direction: column; }.pen-course-eyebrow,.pen-course-copy,.pen-workflow { position: relative; top: auto; left: auto; width: auto; }.pen-course-copy { margin-top: 40px; z-index: 1; }.pen-course-copy p { margin-top: 28px; }.pen-course-copy .pen-button { margin-top: 24px; }.pen-workflow { position: absolute; bottom: 270px; right: 0; top: auto; left: 24px; font-size: 58px; letter-spacing: -3px; }
+  .pen-course-stage { height: auto; padding: 44px var(--pen-gutter) 48px; display: flex; flex-direction: column; }.pen-course-eyebrow,.pen-course-copy,.pen-workflow { position: relative; top: auto; left: auto; width: auto; }.pen-course-copy { margin-top: 40px; z-index: 1; }.pen-course-copy p { margin-top: 28px; }.pen-course-actions { margin-top: 24px; gap: 12px; }.pen-workflow { position: absolute; bottom: 270px; right: 0; top: auto; left: 24px; font-size: 58px; letter-spacing: -3px; }
 }
 
 /* Shared typography for the introduction, articles and contact headings. */
